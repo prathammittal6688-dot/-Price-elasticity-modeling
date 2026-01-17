@@ -1,0 +1,1001 @@
+price_change_percent,sales_volume_units,competitor_price_usd,product_type,substitutability,brand_strength,market_segment,economic_cycle,advertising_intensity,distribution_width,product_lifecycle_stage,price_elasticity
+-16.375213234553943,7041.0,136.39153603579538,Luxury,High,Weak,Specialty,Peak,Medium,Intensive,Introduction,-1.2670675452665208
+26.751472971350807,1162.0,108.44775357375407,Luxury,Medium,Iconic,Niche,Contraction,High,Intensive,,
+10.127918666036521,1791.0,91.80646575733206,Budget,Medium,Moderate,Specialty,Peak,Low,Selective,Growth,-1.6494364313609817
+-1.5890666120285033,,125.24834562490454,Luxury,High,Strong,Mass Market,,Medium,Intensive,Growth,-1.0865801116061107
+-28.84328007679968,4732.0,106.78740344579829,Standard,Medium,Moderate,Mass Market,Contraction,High,Intensive,Decline,-2.96372296042488
+12.057878899201285,7648.0,148.79037122679057,Budget,Low,Weak,Specialty,Trough,High,Intensive,Decline,-2.4026607823649986
+11.483623803664692,8987.0,85.54587291968797,Standard,Medium,Iconic,Niche,Peak,Low,Selective,Maturity,-0.1484835476823796
+23.503974503191458,15752.0,89.12716582637532,Luxury,High,Weak,Specialty,Peak,High,Intensive,Decline,-3.231625512359238
+-22.082394824982874,14298.0,99.2815385630048,Budget,High,Weak,Mass Market,Contraction,Low,Intensive,Introduction,-0.5086157758526304
+-29.500542839939328,,127.45200910598238,Budget,Medium,Iconic,Mass Market,,Medium,Intensive,Maturity,-1.534670215517001
+16.3488892732384,15417.0,86.71775653033563,Premium,Low,Iconic,Specialty,Peak,Low,Selective,Growth,-0.9797135293305743
+7.165680811727846,314.0,112.79365246402486,Premium,High,Iconic,Niche,Contraction,Low,Selective,Introduction,-1.9822880273283459
+,5281.0,81.80593426411649,,High,Iconic,Mass Market,Trough,Low,Intensive,Decline,-1.0960223976084933
+-10.764508180307129,16133.0,83.2153831726673,Premium,High,Weak,Mass Market,,Low,Intensive,Introduction,-0.3330046481376834
+-11.216891359043426,9963.0,92.10886242279237,Budget,Medium,Iconic,Specialty,Peak,Low,Intensive,Maturity,-1.4122964572595897
+25.395588208574736,9392.0,137.94929368598477,Luxury,Medium,Strong,Mass Market,Trough,,Selective,Decline,-3.5290836566416193
+18.025488574816272,3631.0,104.83605564101947,Standard,High,Moderate,Mass Market,Contraction,Medium,Intensive,Decline,-2.170889483096447
+6.458491091642024,3138.0,99.30983636607908,Luxury,High,Weak,Mass Market,Contraction,Medium,Intensive,Introduction,-2.1484399181629468
+26.01960153745948,817.0,,Luxury,Low,Strong,Specialty,Peak,Medium,Selective,Introduction,-1.4955860477721807
+9.362093710300627,2626.0,113.95524900490688,Premium,High,Weak,Niche,Peak,High,Intensive,Decline,-1.8652639296748732
+25.30771626829413,11538.0,92.18003219142742,Premium,Low,Moderate,Niche,Trough,Low,Selective,Decline,-1.9750215100043165
+,,81.26619322878855,Premium,High,Moderate,Specialty,Peak,,Selective,Introduction,-2.475897617287072
+-4.600606186546159,,138.7583065029896,Standard,Medium,Moderate,,Peak,Medium,Intensive,,-3.442713428649686
+10.578482449330657,5695.0,117.4313473036708,Budget,,Weak,Mass Market,Expansion,High,Selective,Growth,-2.69988599102481
+13.065294878445975,17603.0,101.01366018271993,Standard,High,Strong,Specialty,Trough,Medium,Selective,Decline,-3.7423143361000433
+-24.806019056502713,5005.0,124.32740603577534,Standard,Medium,Moderate,Niche,Trough,Medium,Intensive,Introduction,-0.3291946686257785
+-18.910755736407143,6484.0,104.1262927904786,Luxury,Medium,Iconic,Specialty,Expansion,Low,Selective,Introduction,-0.167174729921443
+28.609513212451084,8090.0,,Standard,Medium,Moderate,Niche,Contraction,Medium,Selective,Maturity,-2.7751312952486336
+-21.01861679001908,9497.0,81.60146666490434,Budget,Medium,Strong,Niche,Expansion,Medium,Intensive,Introduction,-0.965217016222192
+22.25572266300437,5396.0,135.51278038103567,Standard,High,Weak,Specialty,Contraction,Medium,Selective,Growth,-3.8707629964264827
+16.30564407546445,5339.0,138.43648147464864,Standard,High,Weak,Mass Market,,Low,Selective,Decline,-0.8061019379967753
+1.9278214608135862,16994.0,81.35519641554825,Luxury,Low,Strong,Specialty,Contraction,High,Selective,Growth,-1.4662135699785441
+-8.280645168530075,1434.0,107.20631447763276,Standard,Low,Weak,Specialty,Trough,High,Intensive,Growth,-0.3487481213813677
+7.405348832198342,4240.0,100.64011686357145,Standard,High,,Niche,Trough,Low,Selective,Introduction,-1.2575525760492225
+21.77032931502186,16384.0,134.25012868209097,Budget,Low,Strong,Specialty,Peak,Low,Selective,Maturity,-1.936182637996454
+-26.233719222921955,4516.0,138.4726104734975,Standard,Medium,Weak,Niche,Expansion,Low,Intensive,Maturity,-2.5113377035929894
+-19.892278988741097,17984.0,89.6700396326493,Standard,Medium,Weak,Specialty,Peak,High,Selective,Growth,-1.6222767968932175
+14.040863989840453,10848.0,101.335681097905,Luxury,Low,Strong,Specialty,Trough,,Selective,Maturity,-1.1776149559711766
+2.676552966433377,19534.0,143.1564480070848,Luxury,High,Strong,Mass Market,Trough,High,Selective,Growth,-1.4383131704175285
+7.989151723227025,2000.0,125.34040516599268,,Medium,Strong,Mass Market,Peak,,Intensive,Growth,-1.254250234362532
+23.96820479540846,11683.0,141.67401745537904,Luxury,Low,Iconic,Specialty,Contraction,Medium,Intensive,Maturity,-2.732067353771569
+-20.6723537984895,7381.0,146.82394813468156,Premium,High,Strong,,Expansion,Low,Selective,Maturity,-3.5751833137951614
+5.677708597075338,8134.0,98.97187462493298,Standard,High,,Mass Market,Expansion,Low,Intensive,Growth,-3.9692376850266746
+,7656.0,143.4684231660815,Premium,High,Iconic,Mass Market,Contraction,High,Selective,Decline,-1.1093399710009355
+-5.175211669421888,19826.0,85.69762405898507,Premium,Medium,Strong,Niche,Contraction,High,Selective,Growth,
+-0.08127032682479651,4549.0,119.1719326086988,Premium,Medium,Strong,Mass Market,Peak,Medium,Intensive,Growth,-1.1313048525429719
+-29.51089736048436,2055.0,142.76860974814082,Budget,,Moderate,Mass Market,Trough,Medium,Selective,Introduction,
+-25.905341835278627,1498.0,113.15079900790421,Standard,Medium,Weak,Specialty,Expansion,Low,Selective,Maturity,-1.6488001770768794
+13.908635270998907,2789.0,123.52301492403382,Premium,Medium,Weak,Mass Market,Trough,Medium,Intensive,Maturity,-2.9438390832515307
+22.535795620303944,18552.0,83.36887337641586,Budget,Low,Iconic,Niche,Contraction,Low,Intensive,Growth,-0.8289211404684735
+-22.56575415397132,19234.0,141.11618540465122,Luxury,Medium,Strong,Specialty,Peak,Low,Selective,Introduction,-1.9275209762825325
+19.36283153499472,8639.0,136.9339416147881,Standard,Medium,Iconic,Specialty,Trough,Medium,Intensive,,-0.6830448908087701
+21.14177845738412,15947.0,135.6577287109398,Standard,Medium,Moderate,Niche,Peak,Low,Selective,,-1.2097529461465055
+-13.165365875015446,10843.0,121.01783073205553,Budget,High,Strong,Niche,Peak,High,Intensive,Introduction,-0.492815036004707
+-26.02190787576401,19038.0,139.15992407928695,Luxury,Medium,Iconic,Mass Market,Contraction,Low,Selective,Growth,-2.318297950058798
+21.21987924229837,13369.0,,Standard,High,Iconic,Niche,Peak,Low,Selective,Growth,-3.127574383926956
+-23.93436735652344,17411.0,125.20946586752848,Luxury,Medium,Moderate,Niche,Expansion,High,Selective,Maturity,-1.506387080315204
+3.4058901053824684,3418.0,81.9355202637907,Luxury,Medium,Moderate,,Expansion,Medium,Intensive,Introduction,-2.5717787855803413
+,16619.0,,Budget,Low,Moderate,Mass Market,Trough,Medium,Selective,Maturity,-2.4315389010436945
+6.0225515766835045,765.0,94.37000133140994,Standard,Medium,Weak,Mass Market,Peak,Medium,Intensive,Decline,-2.808018941645439
+20.784416672914467,5042.0,123.73587145429573,,Medium,Moderate,Niche,Expansion,High,Intensive,Growth,-1.9009714572634748
+17.98261145652406,535.0,105.43034881153467,Luxury,Low,Strong,Specialty,Peak,Medium,Selective,Introduction,-3.207580141043613
+18.699316099716583,5670.0,145.2029089065321,Budget,High,Weak,Niche,Trough,High,Intensive,Growth,
+6.9432882964056475,8443.0,143.72468843875805,Luxury,Low,Strong,Niche,Expansion,Low,Intensive,Maturity,-3.119153590273282
+-9.824414876966053,4659.0,87.36250359952494,Premium,Medium,Strong,Mass Market,Trough,Medium,Selective,Growth,-2.493347206726797
+-14.601996695332604,10765.0,92.76659608587457,Standard,High,Weak,Specialty,Contraction,High,Selective,Introduction,-1.2584491269214202
+3.0989355333290973,7783.0,128.7261172794959,Premium,Medium,Weak,Niche,Contraction,High,,Introduction,-0.6695863324960989
+-15.690784166377496,9213.0,107.89860499385227,Premium,,Moderate,Niche,Contraction,Medium,Intensive,Maturity,-1.1290803269483471
+26.343609345559337,7712.0,136.17962204068664,Standard,High,Weak,Mass Market,Peak,Medium,Intensive,Growth,-2.0596809271296364
+8.185152808434808,5893.0,98.25983975517877,Standard,High,Strong,Specialty,Trough,Low,,Growth,-1.5362646609588961
+-6.254389272924559,9021.0,133.66378810168945,,Low,Weak,Mass Market,Contraction,Medium,Intensive,,-0.788444906637348
+11.857891920099313,16118.0,111.74434689791826,Luxury,Medium,Moderate,Specialty,Expansion,High,Selective,Decline,-1.7379056579207943
+-13.910718327697424,6477.0,119.0388578933802,Standard,High,Moderate,Specialty,Trough,Medium,Intensive,Introduction,-1.761599969179981
+4.9007161434602935,9649.0,105.40991553886768,Luxury,Low,Iconic,Niche,Trough,Medium,Intensive,Introduction,-2.502291764860696
+16.190423303076287,16330.0,102.13819287596634,Premium,Medium,Moderate,Mass Market,Contraction,Low,Intensive,Growth,-1.879707768753775
+-18.9588923179438,3706.0,111.65111540359574,Luxury,Low,,Mass Market,Contraction,Low,Intensive,Maturity,-3.1359083713304106
+-7.758940048980524,12847.0,,Premium,Medium,Weak,Niche,Trough,Low,Intensive,Maturity,-1.5807712039567279
+25.65388918492127,1671.0,110.12767012097095,Luxury,Low,Strong,Mass Market,Expansion,Medium,Selective,Decline,-3.415903549303441
+-18.658195678364237,2526.0,,Luxury,Medium,Weak,Mass Market,Expansion,Medium,Selective,Introduction,-2.881391627683551
+21.658453048015453,5881.0,141.1851924993969,Luxury,High,Moderate,Mass Market,Trough,Low,Intensive,Decline,-2.0784235007901595
+8.114116381046927,9595.0,101.89736809700483,Budget,High,Weak,,Trough,Low,Selective,Introduction,-1.2363541794778183
+,6809.0,111.15728752968883,Premium,High,Strong,Niche,Peak,High,Intensive,Growth,-3.5966718696717734
+-9.37458325726142,19910.0,89.02742211899704,Luxury,High,Weak,Specialty,Peak,Low,Intensive,Growth,
+27.28734816269023,9252.0,107.5348966838154,Budget,Medium,Weak,Mass Market,Trough,Low,Intensive,Maturity,-0.16855730273324543
+15.11336860181624,14450.0,101.86687903812043,Standard,Medium,Strong,Specialty,Peak,High,Intensive,,-3.932017642337014
+6.871130564599895,8469.0,119.85937570841841,Premium,Medium,Moderate,Specialty,,Low,Selective,Introduction,-1.22135887790072
+-1.2070701389134229,716.0,,Luxury,High,Weak,Niche,Expansion,,Selective,Decline,-1.7796894668390228
+29.48437656212532,6350.0,91.33627700952874,Budget,Medium,Moderate,Specialty,Peak,High,Selective,Decline,-2.940292471306366
+,6829.0,133.8846484968608,Budget,Medium,Iconic,Mass Market,Expansion,Low,Intensive,Maturity,-3.831155307911796
+16.35940846539725,,139.52081635546278,Premium,Medium,Weak,Mass Market,Contraction,High,Intensive,Growth,-0.3926029143747183
+7.651273089164562,2480.0,149.98267946698408,Luxury,Low,Moderate,Niche,Peak,Low,,Growth,-1.5615903741667228
+19.283552958382927,15431.0,117.22384415779725,Budget,High,Iconic,Specialty,Peak,Medium,Selective,,-3.1413973064779164
+29.376684291494392,16063.0,102.91070238006422,Luxury,Low,Strong,Specialty,Trough,Low,Intensive,Growth,-0.564258132104714
+19.085054320937978,18997.0,143.65504213928378,,Low,Iconic,Specialty,Trough,High,Selective,Decline,-1.610497245926441
+,3582.0,140.8511672535615,Standard,Medium,Weak,Mass Market,Expansion,Low,Selective,Growth,-2.361716701445875
+12.886206520547539,8656.0,117.2796666933971,Premium,Medium,Strong,Mass Market,Contraction,Low,Selective,Decline,-1.6515237795115607
+24.366373549486475,15699.0,137.24351893946726,Premium,High,Weak,Mass Market,Trough,High,Intensive,,-2.832053838067818
+-28.37263747505602,13958.0,102.5191469842718,Standard,Low,Moderate,Specialty,Trough,Medium,Selective,Maturity,-3.7392831287274872
+5.60907862904061,5249.0,99.84111192115391,,Low,Strong,Niche,Expansion,Medium,Selective,Decline,-3.2698303091194
+-27.02213183682478,7351.0,140.90167565313808,Premium,Medium,Weak,Mass Market,Peak,Medium,Intensive,,-2.8725094137913403
+-26.82885885516625,19440.0,149.13696062241877,Luxury,Medium,Moderate,Specialty,Peak,Low,Intensive,Growth,-3.1656880153442026
+18.897653037251104,11588.0,145.7756008278572,Luxury,High,Strong,Specialty,Peak,Medium,Intensive,Introduction,-1.5856241517180005
+5.538391078513968,11514.0,100.88537418055932,Budget,Medium,Moderate,Mass Market,Contraction,Low,Selective,Decline,-2.021671118933688
+,12869.0,95.50406258962991,Premium,Low,Weak,Specialty,Peak,Medium,Selective,Introduction,-3.6958311964213455
+5.633574505492923,10540.0,91.81913575631307,Standard,Low,Weak,Niche,Peak,Low,Selective,Decline,-3.131297062812793
+20.527491700496093,1749.0,131.67538723273793,Budget,Medium,Moderate,Mass Market,Peak,Medium,Selective,Introduction,-3.1931364777713664
+2.829495836635644,11700.0,113.38441532379086,Luxury,Medium,Iconic,Niche,Expansion,Low,Intensive,Decline,-2.85755798583061
+14.129903042885594,2203.0,95.9085273884337,Luxury,Low,Moderate,Niche,Peak,High,Selective,Maturity,-0.9417192967180457
+2.1440619040579847,15043.0,146.57281094202756,Standard,Medium,Strong,Specialty,Peak,Medium,Selective,Introduction,-0.7266692185825652
+-13.056286999177857,17527.0,125.89565083345587,Premium,Low,Strong,Niche,Trough,Medium,,Growth,-1.0317502764356306
+4.226399955747034,4873.0,112.45905620131239,Budget,Low,Moderate,Specialty,Trough,Medium,Intensive,Maturity,-0.5317828354928107
+4.115659722213756,11988.0,93.46474644367095,,Low,Strong,Specialty,Contraction,Low,Selective,Decline,-2.6172191679567476
+-2.332299317830689,16264.0,143.73575172900323,Luxury,Medium,Weak,Niche,Peak,Low,Intensive,Growth,-3.779257542422889
+15.37295152976207,15488.0,102.09458542137918,Standard,,Moderate,Specialty,Expansion,High,Intensive,Decline,-1.23939775208783
+28.26822922472209,1423.0,87.7841648815838,Standard,,Strong,Mass Market,Expansion,High,Selective,Maturity,
+1.0512547885350827,5025.0,118.62984101965597,Standard,Low,Strong,Mass Market,Trough,Low,Selective,Introduction,-3.027681437298599
+15.972069559448279,17299.0,138.67470175160915,Budget,Low,Moderate,Niche,Contraction,Low,,Growth,-2.8496607314844504
+-1.3709557654088869,12724.0,105.18442139392081,Premium,Low,Moderate,Specialty,Contraction,Medium,Selective,Growth,-3.7597893067572086
+-10.962414454055388,7361.0,135.44080022035328,Luxury,Medium,Weak,Mass Market,Expansion,Low,Intensive,Growth,-0.22919742795388176
+23.072703913588306,18346.0,81.95342604244972,Luxury,Medium,Iconic,Mass Market,Contraction,Medium,Selective,Maturity,-1.978571127703967
+-0.6789614350753368,,105.89952895938217,,Low,Strong,Mass Market,Peak,High,Selective,Maturity,-3.00142673438969
+20.27339849427615,4334.0,122.34278553110894,Luxury,Medium,Weak,Niche,,High,Selective,Decline,-1.4648329546675205
+-4.69152732542198,16869.0,134.16972732036268,Premium,High,Iconic,Specialty,Peak,Low,Selective,,-2.1136342891115607
+17.90157442555057,3229.0,83.61423074387018,Standard,High,Iconic,Specialty,Expansion,High,Selective,Growth,-1.7727145755135894
+,15935.0,87.12245412270724,Budget,Medium,Strong,Niche,Expansion,Low,Selective,Maturity,-3.1485687301087637
+11.05140428628242,11654.0,100.08379881063959,Luxury,High,Moderate,Specialty,Trough,Low,Selective,Maturity,-3.748041503195042
+-7.678072131365781,8258.0,95.93904854269104,Standard,Low,Moderate,,Contraction,High,Intensive,Introduction,-3.782130105389064
+-17.892986059517167,14658.0,121.54367752450176,Standard,Low,Weak,Niche,Expansion,Low,Intensive,Growth,-0.43129987499598776
+15.846818898814107,12481.0,90.95539590135547,Luxury,Low,Moderate,Mass Market,Expansion,High,Intensive,Decline,-0.30927114029451896
+-25.49996701420185,7558.0,127.99839341346646,Budget,High,Strong,Niche,Peak,Low,Selective,Maturity,-2.3477922637662787
+26.23296264984039,7343.0,80.42686668572983,Standard,High,Iconic,Niche,Expansion,Medium,Intensive,Maturity,-0.391611733095095
+1.8606036063670253,11344.0,143.96378388505397,Budget,High,Strong,Specialty,Peak,Medium,Selective,Decline,-1.1096196641948435
+-10.516603895603232,12298.0,145.5820967015448,Standard,Medium,Weak,Niche,Trough,High,Selective,Maturity,-3.1228627534432096
+-15.045627488032816,14960.0,82.88127982157452,Budget,Medium,Weak,Mass Market,Expansion,High,Selective,Decline,-2.6896288478187245
+15.365130981059089,4532.0,102.68907562556734,Luxury,Low,Moderate,Niche,Contraction,Medium,Intensive,Maturity,-3.199803587098595
+-22.555906082695966,6310.0,118.95883248740765,Standard,Medium,Weak,Mass Market,Contraction,Low,Selective,Growth,-2.0146881682500988
+14.653592574567675,12690.0,116.91258310903238,Premium,Medium,Iconic,Specialty,Expansion,Medium,Selective,Introduction,-0.9239809360329585
+-16.284843746913488,12688.0,149.06586954163024,Luxury,Medium,Weak,Specialty,Peak,Medium,Intensive,Growth,-3.521165230043063
+-13.896978907963518,19378.0,87.39802624554217,Premium,Medium,Strong,Specialty,Expansion,Medium,Selective,Introduction,-3.2321701372367455
+9.719978042008016,,84.3905160321163,Premium,Medium,Weak,Niche,Trough,Medium,Intensive,Decline,-0.6067611916087197
+1.0621895486358284,11580.0,118.96694224648817,,Medium,Moderate,Niche,Trough,Low,Selective,Decline,-2.30266786676595
+2.529871462860399,6774.0,132.59421089647333,Premium,High,Weak,Specialty,Trough,,Selective,Decline,-2.606004387438456
+19.518627109868333,17869.0,126.1421852746441,Budget,Low,Moderate,Specialty,Contraction,Low,Intensive,Decline,-2.312613363788918
+6.895293051173304,12519.0,114.48489062213794,Budget,Medium,Strong,Specialty,Peak,Low,Selective,Growth,
+6.368224942331423,3210.0,139.28151814279545,Premium,,Weak,Specialty,Peak,High,Intensive,Introduction,-0.6432187272842276
+18.687235792157615,,115.74553414576636,Budget,Low,Moderate,Niche,Expansion,Low,Selective,,-2.934852189636999
+-3.4003841552909897,9103.0,83.66425911131448,Standard,Medium,Weak,Niche,Expansion,High,Selective,Maturity,-2.166811871957889
+-6.236242497891901,14889.0,108.07549288659476,Premium,Low,Weak,Niche,Expansion,,Selective,Introduction,-0.5714067144008155
+-24.23967323259378,19113.0,142.49426107378326,Luxury,High,Strong,Mass Market,Peak,Medium,Selective,Decline,-0.594198366331832
+-29.156156227999663,3007.0,144.330180225153,Standard,High,Strong,Niche,Peak,High,Intensive,Decline,
+13.38153956678812,14123.0,139.97110389003285,Budget,High,Weak,,Contraction,Medium,Selective,Growth,-2.893697286115509
+-0.7053989943358197,11197.0,98.25451732403752,Budget,Low,Iconic,Specialty,Peak,Medium,Intensive,Growth,
+,15548.0,112.58703328290756,Luxury,Medium,Weak,Niche,Expansion,High,Intensive,Introduction,-0.9490849480944687
+27.7762706259281,10803.0,113.08673296127613,Budget,High,Iconic,Mass Market,Expansion,High,Intensive,Growth,-0.1364061440539568
+-24.51324255964588,6123.0,145.92252857252234,Budget,Low,,Specialty,Expansion,Low,Selective,Decline,-0.6807040847432497
+-24.997070695131868,12774.0,104.67869679640273,Premium,Medium,Iconic,Mass Market,Peak,Low,Selective,Decline,-1.679867067512673
+-10.251866342790649,387.0,96.2636022188658,Luxury,Medium,Weak,Specialty,Trough,High,Intensive,Decline,-3.7791812363613677
+-0.8071218954860342,15542.0,98.15773842925012,Standard,High,Moderate,,Trough,,Selective,Growth,-0.42047937043272565
+-17.874490944579247,11254.0,135.80808397592503,Luxury,Low,Strong,Niche,Contraction,Medium,Selective,Decline,-1.50805664164356
+-22.295176237796152,15898.0,85.47306364134694,Premium,High,Iconic,,Trough,Low,Selective,Introduction,-1.629514306277923
+,2610.0,81.72059362027963,Standard,Low,Weak,Mass Market,,High,Intensive,Introduction,-2.1076369257086705
+-9.524074601660498,14131.0,106.06601407881286,Luxury,High,Moderate,Specialty,Peak,Medium,Intensive,Maturity,-1.2513069387704152
+22.526509454286412,2920.0,95.91414848460785,Luxury,High,Iconic,Specialty,Contraction,Medium,Intensive,Maturity,-1.566279957997481
+19.86315511813065,7149.0,131.04823737762757,Premium,Low,Weak,Mass Market,Trough,Medium,Intensive,Growth,-1.6409458614298478
+29.840924305108665,3439.0,87.9333339953121,Luxury,Medium,Moderate,Niche,Contraction,Medium,Intensive,Growth,
+,9792.0,91.98783797438962,Premium,High,Iconic,Mass Market,Expansion,Low,Intensive,Decline,-2.147238129574523
+-14.583606333037938,8374.0,,Budget,Medium,Strong,Niche,Trough,Medium,Intensive,Growth,-1.8461130122828706
+5.832797110749588,15487.0,82.15577906354306,Luxury,Low,Moderate,Niche,Expansion,Low,Intensive,Decline,-3.791055158444581
+8.034191922939812,19127.0,142.95184227413415,Budget,Low,Weak,Niche,Peak,Low,Intensive,Introduction,-0.12033474737129257
+18.61271626131345,9877.0,128.6048095536044,Budget,Medium,Strong,Specialty,,Medium,Selective,Decline,-1.1491830113568353
+5.259497806316929,13203.0,125.3760062315651,Luxury,Low,Iconic,Mass Market,Contraction,High,Intensive,Maturity,-3.6814183072591296
+9.079792083528105,7752.0,85.8793733297878,Premium,Low,Weak,Niche,Contraction,High,Intensive,Growth,-2.416626600685575
+18.79918279593862,8625.0,97.76251711711225,Premium,Low,Weak,Mass Market,Contraction,,Intensive,Introduction,-0.3849695640242907
+,8250.0,133.21176531995792,Standard,High,Iconic,Specialty,Expansion,Medium,Selective,Maturity,-1.263605585617329
+-10.82326456649161,19910.0,121.79287260999637,Standard,High,Iconic,Specialty,Contraction,Medium,Selective,Decline,-0.7675309080347104
+-29.917004602747085,15361.0,127.5125278806963,Premium,Medium,Moderate,Mass Market,Peak,,Selective,Decline,-3.556630923195078
+15.042712087088738,2312.0,109.93122790524998,Standard,Medium,Iconic,Mass Market,Trough,Medium,Selective,Growth,-2.629937941882707
+-21.049944156238624,7411.0,130.65844355477702,,High,Moderate,Specialty,Expansion,High,,Growth,-0.10589675867210202
+11.479749188109835,15827.0,95.09068133753158,,High,Weak,,Trough,High,Selective,Decline,-0.27402460773316406
+0.9954383566267602,18547.0,80.10124159037409,Premium,Medium,Moderate,Niche,Trough,Low,,Maturity,-2.992729955509237
+-14.761483695586623,8508.0,99.30165269690076,Budget,High,Weak,Niche,Trough,High,Intensive,Maturity,-0.6449953122473797
+-3.455836645494209,10055.0,149.28980678427595,Budget,,Moderate,Specialty,Trough,Medium,Intensive,Decline,-1.4830874177857853
+-22.65781150413627,15067.0,134.6541681193291,Premium,Low,Strong,Niche,Expansion,Low,Intensive,Maturity,-3.7389884316786404
+-17.3101310255423,987.0,111.0228992348007,Budget,High,Moderate,Mass Market,Expansion,Low,Intensive,Decline,
+-11.973890072890711,2360.0,119.77521800057346,Budget,Low,Strong,Mass Market,Peak,High,Intensive,Growth,-2.9966661726928434
+17.720242591962162,12775.0,128.63438838916187,Budget,Low,Iconic,Niche,Peak,High,Intensive,Decline,-3.1613543435758373
+14.959197537127643,3353.0,112.33505282344055,Luxury,Low,Iconic,Niche,Peak,High,Intensive,Growth,-0.2780327500668869
+4.749601846454524,10575.0,149.2040989090933,Budget,Medium,Weak,Specialty,Contraction,Medium,Selective,Decline,-0.189805925713594
+3.774997037373602,19287.0,104.03620249131727,Budget,High,Weak,Specialty,Trough,High,Intensive,Maturity,-3.3745935393782602
+-26.48766926010886,3130.0,102.53846577932993,Standard,High,Iconic,Mass Market,Trough,Medium,Selective,Decline,-0.17964678222868224
+-3.9250341199176404,15008.0,108.97789957032698,Budget,Medium,Weak,Mass Market,Peak,Low,Intensive,Growth,-1.9529054762234166
+12.821853952192988,2524.0,114.72335161038087,Premium,High,Strong,Niche,Expansion,High,Selective,Maturity,-2.078424033902235
+-8.674622743857764,3995.0,118.58629025634264,Standard,,Weak,Niche,Contraction,High,Intensive,Decline,
+-2.1167205285758826,8570.0,148.6201345240163,,Medium,Weak,Mass Market,Expansion,Low,Selective,Maturity,-0.3881241165510887
+-27.993930239814844,7613.0,145.93345012082403,Standard,Low,,Mass Market,Expansion,High,,Decline,-2.672911532849567
+19.595033208337014,5327.0,120.07504936478651,Luxury,High,Weak,Mass Market,Peak,High,Selective,Decline,-2.7841252743744707
+6.854007545702302,16956.0,123.84208779318767,Premium,Medium,Weak,Niche,Expansion,High,Selective,Introduction,-3.153822497640447
+12.07092098750514,1975.0,99.08239227986351,Budget,Medium,Moderate,Mass Market,Expansion,High,Selective,Maturity,-2.5346076107075035
+,4226.0,100.79109909293281,Budget,Low,Weak,Mass Market,Contraction,Medium,Intensive,Maturity,-2.8371882288358723
+18.538952571131638,5591.0,130.32633571730733,,Low,Iconic,Mass Market,Contraction,High,Selective,,-1.5979037615943859
+6.916133924207664,6128.0,123.0027275056799,Luxury,High,Iconic,Mass Market,Expansion,Medium,Selective,Growth,-3.7082331555479877
+18.472993964219008,911.0,94.59426484283377,Premium,Low,Moderate,Mass Market,Expansion,High,Selective,Maturity,-1.4934243694117133
+5.20618206743999,5657.0,116.01867577852971,Luxury,Low,Moderate,Specialty,Peak,Medium,Intensive,Decline,-3.0025619058500936
+-25.508570534740986,18576.0,99.96963493619583,Standard,Low,Moderate,Mass Market,Expansion,Medium,Intensive,Growth,-2.581888703852294
+16.0340089562635,13471.0,130.3216906673014,Luxury,Low,Strong,Mass Market,Peak,Medium,Selective,Maturity,-3.5628831993718135
+24.978163151066838,9536.0,110.55365805374768,Luxury,Medium,Strong,Specialty,Contraction,Medium,Intensive,Introduction,-3.177955029046543
+-3.9336437507734203,2713.0,144.3557211948338,Budget,High,Weak,Mass Market,Expansion,High,,Introduction,-3.9744917070459187
+26.77842706400928,3682.0,135.7965698275235,Standard,Medium,Strong,Mass Market,Peak,Medium,Intensive,Decline,-3.7108738352837736
+-12.158147396348959,10186.0,116.09311378385962,Luxury,Medium,Strong,Specialty,Peak,Medium,Selective,Decline,-1.6781722819532288
+-28.65122902085237,19085.0,112.51311455305918,Budget,,Moderate,Specialty,Trough,Medium,Intensive,Growth,-2.537747856975103
+,18109.0,142.4651532228223,Premium,,Strong,Mass Market,Peak,Medium,Selective,Decline,-2.220675960808241
+13.236652882086545,3534.0,112.87244424845503,Premium,Medium,Moderate,Specialty,Contraction,Low,Intensive,Maturity,-0.3171809016148135
+-25.478636784573357,13017.0,101.18439454182398,Premium,,Moderate,Mass Market,Peak,High,Selective,Decline,-1.649607121103839
+-1.797925287324535,14644.0,86.61675993642129,Premium,Medium,,Specialty,Trough,Low,Intensive,Growth,-3.3693017417478184
+13.559484535672354,18292.0,96.16653321126981,Standard,High,Moderate,Niche,Trough,Low,Selective,Maturity,-1.6566464193428048
+-22.706553945407467,6319.0,101.63968113608291,Budget,,Iconic,Mass Market,Trough,Medium,,Decline,-1.1785474775959943
+-5.432328821607356,3032.0,120.69418181804667,Budget,Medium,Strong,Niche,Expansion,Low,Selective,Maturity,-3.9039024970477043
+-17.015654546260528,11461.0,92.2972979254212,Premium,Low,Weak,Mass Market,Contraction,Medium,Intensive,Introduction,-0.4768710870729209
+-16.191938869636182,931.0,114.35301792131062,Budget,Medium,Weak,Niche,Expansion,Low,Selective,,
+,10274.0,129.1216736857572,Budget,High,Weak,Mass Market,Trough,Low,Intensive,Decline,-3.4565648827766164
+15.063870611902814,16175.0,135.71740498168077,Premium,Medium,Iconic,Niche,Expansion,,Intensive,Growth,-3.730068147025444
+9.148772537240376,11888.0,84.97889602344108,Luxury,Medium,Strong,Specialty,Peak,Low,Selective,Growth,-3.6002951378860097
+-8.309053170078492,5736.0,83.54993311624361,,Medium,Moderate,Mass Market,Expansion,Medium,Selective,,-1.7059554906894543
+-27.5459056767249,6164.0,132.1576731528537,Luxury,Medium,Iconic,Specialty,Peak,High,Selective,Introduction,-3.368192177979414
+28.372493301804077,734.0,86.765530474037,Standard,Low,Iconic,Niche,Trough,High,Selective,Decline,-2.4329134558385657
+9.564982993626415,10423.0,146.26090614104208,Premium,Low,Strong,Niche,Trough,High,Intensive,Introduction,-1.2525783820311305
+-22.52430473877625,8157.0,146.45395976628032,Premium,Low,,Niche,Peak,High,Intensive,Growth,-2.1108529567720287
+-27.632691298584366,13231.0,101.71499342394921,Premium,Low,Weak,Mass Market,Contraction,Medium,Selective,Decline,-1.0137905662330864
+-7.572576623220311,19872.0,102.91677155923819,Standard,Low,Iconic,Mass Market,Trough,High,Intensive,Growth,-2.6365727562850996
+1.301874892586401,13225.0,137.33304266589795,Budget,Medium,Strong,Specialty,Contraction,High,Intensive,Maturity,-1.4484429898253297
+-29.131550261341836,1155.0,81.17382995463831,Standard,,Strong,Mass Market,Peak,High,Selective,Introduction,-3.822428719918075
+-8.78994317375263,2312.0,137.29750059207737,Standard,High,Moderate,Niche,Trough,High,Selective,Introduction,-2.5347674689333752
+-1.312661222180303,13053.0,101.26644262879731,Budget,High,Moderate,Niche,Expansion,High,Selective,Decline,
+22.18745482044585,3937.0,90.92851423017184,Budget,High,Strong,Niche,Contraction,Medium,Selective,Maturity,-3.9540539541120827
+4.111955518085232,13796.0,147.69694176291108,Premium,High,Strong,Niche,Trough,Medium,Intensive,Growth,-0.785038321078249
+21.228307799318117,,100.01624718620407,Standard,Low,Moderate,,,Medium,Selective,Introduction,-1.971610697339846
+17.921992871002168,12288.0,117.31760102400585,Luxury,Low,Iconic,,Trough,High,,,-3.7117933898318163
+-10.947584622715485,14510.0,143.35660628608596,Luxury,Medium,Moderate,Niche,Trough,High,Intensive,Growth,-1.728256793897264
+-27.25553516318415,17164.0,,Premium,Medium,Weak,Mass Market,Contraction,Low,Selective,Maturity,-0.49600750165835317
+-28.18109440488174,5662.0,97.89847783902123,Standard,Low,Weak,Specialty,Trough,High,Intensive,Introduction,-2.748874961379782
+-9.899175303186802,4818.0,80.23989053592058,Budget,High,Weak,Niche,Peak,High,Intensive,Growth,-1.5574690589885392
+-8.450904631185757,8811.0,83.83801392929576,Budget,High,Iconic,Specialty,Expansion,Medium,Intensive,Introduction,-0.8130490649474358
+12.180901716785847,17099.0,125.99246615757758,Standard,Low,Strong,Specialty,,High,Selective,Decline,
+27.083236360414382,10750.0,,Budget,,Moderate,,Expansion,High,Selective,Growth,-3.199937237480214
+10.484961568924774,3610.0,108.20855850854642,Luxury,Low,Weak,Niche,Trough,High,Selective,Growth,-2.2584674937399125
+3.994354990304572,11567.0,140.15791626478682,Luxury,High,Weak,Mass Market,Contraction,Medium,Selective,Growth,-1.5943016774528824
+15.129485367633052,16762.0,121.25107165379612,Budget,High,Iconic,Niche,Contraction,Medium,Intensive,Introduction,-0.3231604543900346
+-15.984857155659862,12970.0,121.00114403439187,Budget,High,Strong,Specialty,Expansion,Medium,Intensive,Decline,-1.6709168144134798
+-15.706113532127787,16405.0,141.857482913247,Standard,High,Iconic,Niche,Contraction,Low,Intensive,Maturity,-3.8328960519435173
+-1.0639159548999366,15912.0,104.48212482789701,Budget,Medium,Strong,Niche,Trough,High,Intensive,Introduction,-2.842361253404804
+12.222565929896753,19363.0,81.19946258864421,Budget,Low,Weak,Specialty,,Low,Selective,Maturity,-0.7580277264253508
+16.359648407828082,18133.0,92.04262067026842,,Low,Weak,Mass Market,Contraction,Medium,Intensive,Decline,-1.7037334326951976
+7.2047156351107375,13645.0,113.85786918910426,Luxury,High,Moderate,Specialty,Peak,Low,Selective,,-2.125786705909662
+-0.42159820158508055,19640.0,125.23563660411867,Luxury,Medium,Moderate,Niche,Trough,Low,Selective,Growth,-1.7291655596334534
+16.360141266729137,7679.0,101.52842866786048,Premium,Low,Weak,Mass Market,Trough,High,Intensive,Growth,-1.3076961881880536
+-12.00069121742213,11027.0,,Standard,Medium,Strong,Mass Market,Expansion,High,Intensive,Decline,-3.9213984770788626
+-20.86253601678767,8546.0,87.30090982610409,Budget,Low,,Mass Market,Contraction,Medium,Intensive,Introduction,-3.349587096274699
+15.464979077166923,15466.0,139.0585907542686,Luxury,High,Weak,Mass Market,Peak,High,Intensive,Maturity,
+-13.999673585333706,18253.0,101.9245130594992,Standard,High,Strong,Specialty,Trough,,Intensive,Introduction,-2.0543308108843856
+-26.643195864613258,10789.0,126.39779581635088,Premium,High,Moderate,Mass Market,Contraction,Medium,Selective,Decline,-1.7996631769584623
+-16.70951763666663,10552.0,84.86154295370517,Standard,Medium,Moderate,Mass Market,Expansion,Medium,Selective,Growth,
+-27.807891096980704,12153.0,101.77203110521454,Standard,Medium,Moderate,Mass Market,Expansion,Low,Intensive,Maturity,-3.238090507732987
+29.017841071040714,13117.0,94.24093167370253,Luxury,Low,Strong,Niche,Trough,High,Selective,Growth,
+26.361639548939728,12220.0,141.0265354850994,Premium,Low,Weak,Niche,Peak,Low,Selective,Maturity,-1.1674471812304397
+-25.566054781636943,3324.0,,Luxury,Medium,Strong,Niche,Peak,Medium,Selective,Maturity,-3.482278254711826
+29.629490468870763,19894.0,147.80907331049264,Standard,Low,Iconic,Specialty,Trough,High,Selective,Decline,-2.5866051832527255
+6.257150126397143,,93.19984097013045,,Low,Iconic,Mass Market,Expansion,Low,Selective,Maturity,-0.20708188814106787
+9.090422420007279,2352.0,91.78100225558843,Budget,Low,Iconic,Mass Market,Peak,High,Selective,Decline,-3.6564191061141065
+-1.9727938620217564,4546.0,140.9677105839785,Luxury,,Moderate,Mass Market,Expansion,Low,Intensive,Decline,-1.9638863476168784
+-26.67661127262302,730.0,144.89033575347497,Budget,High,Iconic,Specialty,Expansion,Medium,Selective,Maturity,-3.025237279464032
+25.943675763366315,10343.0,129.1804755832669,Premium,High,Weak,Niche,Trough,Low,Selective,Maturity,-3.3400072606220745
+-24.13675145261835,8248.0,,Premium,Low,Moderate,Mass Market,Contraction,High,Selective,Maturity,-2.1605243797975393
+-26.94134873783147,15003.0,137.20803781343722,Budget,Low,Weak,Mass Market,Contraction,Low,Intensive,Decline,-1.7542631413387837
+-14.52616207234687,8942.0,84.2491035716109,Premium,High,Strong,Specialty,Trough,Low,Selective,Decline,-3.011613176596067
+-12.438892419645672,13147.0,,Luxury,High,Strong,Niche,Peak,Medium,Selective,Growth,-1.3877395782633841
+-29.215297771353242,10347.0,139.8760725941549,Luxury,Low,Weak,Specialty,Expansion,Medium,Selective,Maturity,-2.857794054722879
+-25.15009148463715,10534.0,147.9636025734781,Luxury,High,Moderate,Mass Market,Peak,Low,Intensive,Growth,-2.9473518368004923
+14.35650879840474,1570.0,130.14114742620836,Premium,Medium,Strong,Mass Market,Trough,Medium,Intensive,Maturity,-0.8270460304917893
+27.17520334558961,19114.0,122.58290004272125,Standard,,Moderate,Niche,Expansion,Low,Intensive,Maturity,
+-29.895558431092613,8608.0,97.86140852476724,Standard,High,Iconic,Specialty,Expansion,Low,Selective,Maturity,
+-9.795459279401118,5105.0,86.76815440975378,Standard,Low,Weak,Mass Market,Expansion,Medium,Intensive,Introduction,
+-11.844892574010043,17464.0,104.626083323623,,Low,Moderate,Mass Market,Expansion,Medium,Selective,Maturity,-1.3720150306660797
+-2.1109043396234526,16668.0,96.2696712162537,Budget,High,Moderate,Mass Market,Trough,Medium,Selective,Introduction,-0.6354386027360914
+-8.691639644165964,7505.0,103.61674483538216,Premium,High,Iconic,Mass Market,Peak,Low,Selective,,-2.1103870854071904
+7.56860230761027,3331.0,115.43933339328879,Budget,Medium,Weak,Mass Market,Peak,Medium,Intensive,Decline,-2.055819957047194
+-26.23844155331748,15236.0,130.5259801467489,Standard,High,Moderate,Niche,Peak,Medium,Selective,Decline,-1.40721460560155
+4.7129543155004825,,126.676797904086,Premium,Medium,Strong,Niche,Contraction,Medium,Intensive,Introduction,-3.5782904593977753
+-7.910996174342749,3099.0,102.42216829370342,Budget,Medium,Strong,Mass Market,Expansion,Medium,Intensive,Growth,-2.574721452844612
+4.4379524731918,13958.0,116.036528562092,Luxury,Low,Strong,Niche,Expansion,Medium,Intensive,Decline,-0.9850461443375145
+-21.80231122495117,3936.0,120.41825294896111,Standard,Low,Strong,Niche,Peak,High,Selective,Maturity,-0.1777505955842984
+17.933068456028977,4484.0,88.03232692442515,Luxury,High,Strong,Specialty,Trough,Medium,Intensive,Maturity,-3.7710850186356826
+-20.807142730162422,15118.0,111.19245442747587,,High,Iconic,Mass Market,Peak,Low,Selective,Decline,
+12.646058108248909,17855.0,125.232919977389,Premium,High,Iconic,Niche,,High,Intensive,Maturity,-2.3593838114455594
+-10.149605179475707,9910.0,131.2297392927653,Premium,Low,Weak,Specialty,Expansion,High,,Growth,-1.2002229577686805
+-21.392271902686655,19042.0,89.23601631355142,Premium,High,Weak,Niche,Trough,High,Intensive,Decline,-0.14601130377923166
+-26.932996971536298,17973.0,146.10019090963982,Luxury,Medium,Moderate,Specialty,Peak,Low,Selective,Introduction,
+-22.246751658511535,13701.0,134.40349509458483,Premium,Low,Moderate,Niche,Expansion,Medium,Selective,Introduction,-1.7064179695989887
+3.523961613333327,10015.0,102.92243210953264,Budget,Medium,Iconic,Mass Market,Expansion,Low,Intensive,Introduction,-3.4290226278884166
+14.780278481498144,19465.0,135.8413044755439,Premium,Low,Strong,Mass Market,,High,Intensive,Decline,-0.8706997241960224
+6.351643626505201,11649.0,112.17425258068803,Premium,High,Moderate,Niche,Contraction,Medium,Selective,Decline,-0.3423722838816672
+-19.726036795158628,9986.0,131.66640033171416,Standard,High,Moderate,Niche,Trough,High,Intensive,Introduction,-3.760975494999377
+8.684546965575969,896.0,140.77436621094637,Standard,Medium,Weak,Specialty,Contraction,High,,Introduction,-0.2313033076931239
+0.9579962504567305,14520.0,80.09478233588658,Premium,Low,Strong,Mass Market,Peak,High,Intensive,Growth,-2.603896439742728
+-22.375882316588672,1142.0,146.33921397434722,Luxury,Low,Strong,,Peak,High,Intensive,Decline,-3.791888343470964
+-20.853025912969812,5599.0,122.7299086914751,Luxury,Medium,Moderate,Niche,Contraction,Low,Selective,Introduction,-3.042229795271713
+,8968.0,94.97747528095327,Budget,High,Moderate,Mass Market,Peak,High,Selective,Introduction,-1.141540332738988
+0.42286841104594686,5068.0,,Luxury,High,Weak,Specialty,Trough,Medium,Intensive,Growth,-3.7675053021724314
+28.895322932732938,12324.0,108.105580775809,Premium,Low,Iconic,Mass Market,,High,Intensive,Growth,-1.8062879060925257
+-7.210558324297921,9600.0,126.93052579917531,Premium,Low,Moderate,Niche,Trough,High,Selective,Introduction,-3.5040115334750648
+12.067812184690112,10425.0,103.74473027444557,Standard,High,Strong,Niche,Expansion,Medium,Intensive,Maturity,-1.9119246378893542
+-26.99425489352613,19978.0,91.47246706576547,Budget,Low,Weak,Niche,Expansion,Medium,Selective,Growth,-3.6889355592325126
+8.517814858045384,8215.0,,Premium,High,Weak,Niche,Trough,Low,Intensive,,-3.9342872960019983
+-23.082457720146266,,148.22164210455512,Premium,Medium,Strong,Specialty,Contraction,High,Selective,Introduction,-0.9500218574961496
+18.813866454715118,4503.0,142.72540833929975,Budget,High,Weak,Mass Market,Trough,Low,Selective,Introduction,-2.5671921038470584
+14.781328458277663,17403.0,98.74257028017709,Budget,Medium,Iconic,Mass Market,Trough,High,Selective,Introduction,-2.4302553157415394
+-6.79858298911622,12451.0,119.88212609908483,Premium,Low,Weak,Mass Market,Trough,Medium,Selective,Maturity,-0.6227353652800605
+-28.494373711632658,9180.0,99.07207042873713,Standard,High,Weak,Mass Market,Contraction,Low,Selective,Maturity,-1.6383027151013794
+,17261.0,90.53994625751201,Luxury,Low,Moderate,Mass Market,Expansion,Low,Selective,Growth,-1.2279004996699623
+-8.999208629386853,15130.0,97.99611958165444,Luxury,High,Weak,Specialty,Trough,High,Selective,Maturity,-0.4715663819135347
+-13.058335284021261,13618.0,85.47912224159585,Standard,Medium,Moderate,Specialty,Peak,High,Intensive,Growth,-1.4469888361087686
+-23.308149199873668,12402.0,84.79474777759782,Luxury,,Weak,Niche,Trough,Medium,Intensive,Decline,-2.1152332288689735
+9.247586949994648,5888.0,103.77660211887384,Standard,Low,Iconic,Niche,Expansion,Medium,Intensive,,-0.5691692652681417
+-15.564207220030786,5958.0,145.8635321698123,Luxury,Low,Moderate,Mass Market,Trough,High,Intensive,Decline,-3.590678913190859
+19.171724865810184,7563.0,121.25443235192598,Premium,Medium,Iconic,Niche,,High,Intensive,Growth,-0.8236119345816415
+0.6391156339756385,18685.0,127.21749110115606,Luxury,Medium,Iconic,Specialty,Expansion,Medium,Intensive,Decline,-1.9038725037316957
+12.325098640295664,,104.99131156354466,Premium,Medium,Moderate,Specialty,Peak,Low,Selective,Growth,-2.1089945488825945
+11.823362843635145,6376.0,124.0918854095319,Standard,High,Iconic,Specialty,Peak,Low,Selective,Growth,-0.8877688678732558
+,10406.0,105.2216111340143,Standard,High,Weak,Niche,Contraction,Medium,Intensive,Growth,-0.6715090892620155
+-13.19651194767394,13692.0,137.79243108907656,Budget,High,Weak,Specialty,,Low,Intensive,Growth,-1.4193340333292626
+14.902157603126284,15435.0,100.8110468346305,Standard,Medium,Iconic,Niche,Expansion,Medium,Intensive,Introduction,-2.4462751409004797
+-22.341415279036017,,133.74169026887031,Standard,Medium,Iconic,Specialty,Contraction,Low,Intensive,Decline,-0.31566611720425497
+-13.020761576436666,1167.0,109.35289812327035,Budget,Low,Iconic,Mass Market,Contraction,Medium,Selective,Decline,-0.7154144942690146
+,11660.0,95.37660226973334,Luxury,High,Strong,Niche,Peak,High,Selective,Decline,-2.3257850744696107
+9.953434257805114,11259.0,144.95583827504362,Budget,Low,,Mass Market,Trough,High,,Decline,
+-27.195652492418347,17114.0,82.46481834700685,Budget,High,Moderate,Niche,Contraction,,Selective,Growth,
+-15.290519439980237,11572.0,94.04837637657127,Budget,Low,Strong,Specialty,Peak,,Selective,Introduction,-3.2536552264077123
+-1.4873197399465568,1457.0,111.14217223273269,Standard,High,,Niche,Peak,,Intensive,Maturity,
+-4.428319019494747,6839.0,100.32094164237115,Standard,Low,Iconic,Specialty,,High,Intensive,Maturity,-2.859357968874507
+20.908574745748,5689.0,144.76773919576996,Budget,Low,Iconic,Mass Market,Peak,,Intensive,Maturity,-1.270366440528849
+21.146024490914378,13906.0,83.72213232447258,Standard,Low,Iconic,Specialty,Peak,Low,Intensive,Maturity,-2.9290242985104733
+11.187793256449318,11956.0,101.5073761218024,Budget,High,Moderate,Specialty,Expansion,Medium,Intensive,Maturity,-3.2773450045679873
+16.340975006686328,12114.0,105.4175537630508,Premium,,Weak,,Trough,Low,Selective,,-1.1894928396534348
+2.302990804066255,10449.0,104.14763370592104,Premium,Low,Iconic,Mass Market,Contraction,Low,Selective,Maturity,-0.1392375026418593
+15.150198854006291,12281.0,,Luxury,,Strong,Specialty,Expansion,Medium,Intensive,Decline,-1.1851563994544558
+-14.294990106792085,18896.0,96.81590591540797,Budget,High,Strong,Niche,Trough,Low,Intensive,,-1.864196795092817
+-0.9029149128585132,8353.0,110.6240220530841,,,Iconic,Niche,Contraction,High,Selective,Growth,-2.666900378995641
+5.667175589432382,18097.0,88.92926778213928,Premium,Medium,Strong,Niche,Expansion,High,Intensive,Introduction,-2.5396156375220635
+13.090589368384961,7296.0,132.16949227123862,Premium,Medium,Iconic,Mass Market,Expansion,High,Selective,Maturity,-0.27257519472568736
+-11.51427116047551,,91.74281441692324,Premium,,Iconic,Specialty,Expansion,Medium,Selective,Introduction,-1.7091537778630421
+14.887874722184712,4898.0,110.21530614988896,Standard,Medium,Strong,Niche,Peak,Medium,Selective,Introduction,-0.3739068847936773
+,1683.0,124.98756270926668,Budget,Medium,Iconic,Niche,Expansion,Medium,Selective,Decline,-0.3525012713074056
+17.252764172892725,9440.0,123.8794868309378,Standard,Low,Iconic,Mass Market,Peak,High,Intensive,Introduction,-2.8737692589445674
+-17.02580308169568,9568.0,127.57236747461243,Standard,Medium,,Niche,Contraction,Medium,Intensive,Maturity,-0.25336248676510476
+-24.936334211873675,8243.0,145.70731709046242,Luxury,Medium,Strong,Niche,Trough,Medium,Intensive,Maturity,-3.5820658936965355
+-5.554743687560389,8967.0,132.20620480873725,Standard,Medium,Weak,Specialty,Contraction,Medium,Intensive,Growth,-0.829914335240109
+-0.2874296672142904,7464.0,,Luxury,Low,Iconic,,Contraction,Low,Intensive,Introduction,-3.768271630954703
+11.252074175258116,6606.0,111.89474181465509,Standard,High,Moderate,Niche,Peak,High,Intensive,Growth,-1.776086762316326
+16.81570365797665,18455.0,113.34146313539769,Luxury,Low,Strong,Mass Market,Peak,High,Selective,Decline,-3.3367598772590634
+,,114.4464113857355,Premium,Low,Moderate,Niche,Trough,Medium,Intensive,Decline,-2.8538331861174457
+11.503228386349974,16152.0,115.69473914918191,Standard,Medium,Iconic,Specialty,Contraction,Medium,Selective,Growth,-1.7170501761567705
+16.402315260674776,6638.0,128.07691044329303,Premium,High,Iconic,,Expansion,Low,Selective,Introduction,-3.873705549260111
+-17.767146757399267,13094.0,85.96824535348959,Luxury,Medium,Moderate,Specialty,Peak,Medium,Selective,Introduction,-3.451906770100168
+-0.038123388355401744,8434.0,90.50012510197769,Luxury,Medium,,Specialty,Peak,Medium,Intensive,Introduction,-2.6832553640344727
+-11.53878334812465,1744.0,139.19030418012545,Standard,Low,Strong,Niche,Trough,High,Selective,Maturity,-2.1391667155986682
+25.901116002343905,14091.0,112.56498969513362,Premium,,,Specialty,Contraction,Low,Intensive,,-3.2434608226731774
+6.221615333601626,15607.0,,Luxury,Medium,Iconic,Specialty,Expansion,Low,Selective,Growth,-2.20873540321225
+26.359974291497814,19100.0,127.5138198050506,Standard,Low,Iconic,Specialty,Trough,High,Selective,Introduction,
+9.391996824189853,18667.0,87.702833144636,Luxury,Medium,Strong,Specialty,Expansion,High,Intensive,Growth,-2.6768346239464975
+-9.223580015094125,16282.0,124.12123638178022,,High,Weak,Niche,Trough,High,Intensive,Introduction,-3.664335666140468
+12.383590623651116,4474.0,105.94917880578406,Budget,Low,Moderate,Niche,Peak,Low,Selective,Growth,-0.3602937782257989
+-28.10106192157204,15819.0,85.77471796721625,Premium,High,Moderate,Mass Market,Trough,Low,Selective,Maturity,-0.6425724571337312
+-26.185519766739137,,118.40511074246163,Premium,High,Weak,Mass Market,Trough,Medium,Intensive,Growth,-3.0736758702470994
+11.824046591291165,10450.0,124.49793707683295,Luxury,High,Moderate,Niche,Contraction,High,Intensive,Introduction,-0.223724814572416
+-28.599529397526226,19137.0,81.73021273442477,Standard,Low,Strong,Specialty,Peak,Low,Intensive,Decline,-2.313537965570809
+-27.227799863522243,18850.0,127.56871647049205,Budget,Low,Weak,Specialty,Trough,Medium,Selective,,-1.0160350583085966
+3.4948565742904094,4337.0,112.97405265627287,Standard,Medium,,Specialty,,Medium,Selective,Introduction,-0.821404064440026
+26.632965502740795,529.0,100.07498935110611,Luxury,Low,Weak,Niche,Expansion,High,Selective,Introduction,-0.6430452014924666
+15.036574708392713,11302.0,112.7413527429577,Premium,High,Moderate,Mass Market,Expansion,Medium,Intensive,Introduction,-1.6155826078680544
+-14.80115555122634,11863.0,126.98627729355496,Luxury,,Moderate,Specialty,Peak,High,Selective,Decline,
+-21.043217222984754,18204.0,88.6376993635829,Budget,Low,Strong,Specialty,Contraction,High,,Maturity,-1.4291893906511612
+22.07291007127114,19109.0,122.46427966346987,Standard,High,Strong,,Contraction,High,Intensive,Growth,-2.7286957419043674
+-28.99013980259953,10567.0,131.41856120397458,Premium,Medium,Strong,Niche,Expansion,Medium,Intensive,Growth,-1.4542296376955788
+26.44252972684037,1422.0,102.59426871358292,Premium,Low,Iconic,Niche,Expansion,Medium,Selective,Introduction,-2.567252192240508
+0.8164900798404808,10914.0,103.9532014524967,Premium,High,Strong,Mass Market,Contraction,Medium,Selective,Growth,-2.8015759138882492
+26.527558441093824,19623.0,85.17068559918513,Premium,Low,Strong,Mass Market,Contraction,High,,Decline,-3.083107796797953
+11.009069160051816,19181.0,140.3112740996048,Premium,Medium,Iconic,Niche,Contraction,Medium,Selective,Decline,-2.411153579402626
+3.3199588866724596,1073.0,105.54518462807407,Standard,High,Weak,Mass Market,Expansion,Medium,Intensive,Growth,-1.6038245273204788
+-26.73725247335307,10618.0,111.23450402196838,Luxury,Medium,Strong,Mass Market,Trough,High,Selective,Growth,-0.7282880918808394
+8.37851713124094,16897.0,114.79244947624755,Premium,High,Iconic,Specialty,,Low,Selective,Decline,-2.3252868409834675
+,8762.0,130.27905993510154,Premium,Medium,Weak,Specialty,Expansion,Low,Intensive,Growth,
+-0.9156162870054594,10948.0,142.05862372472154,Premium,,Iconic,Specialty,Contraction,High,Intensive,Decline,-0.8066478755536921
+29.72979592753604,16106.0,125.71496601982527,Standard,High,Moderate,Mass Market,Peak,High,Selective,Maturity,-3.336296168207594
+-29.79569279459402,6107.0,,Budget,Medium,Iconic,Specialty,Expansion,Low,Intensive,Growth,-0.8827733864212397
+29.371761740553893,18881.0,86.36665062206282,Premium,High,Iconic,Mass Market,Contraction,High,Intensive,Decline,-3.936768212557109
+17.406191388807244,210.0,102.07235642311892,Premium,Low,Strong,Mass Market,Trough,High,Intensive,Growth,-2.7944705641316148
+5.545041502427772,16421.0,,Budget,Low,Moderate,Niche,Trough,High,Intensive,Growth,-2.9884761723749627
+11.610378153168064,4468.0,87.51631060269665,Premium,Medium,,Mass Market,Contraction,Medium,Selective,Maturity,-1.1608415095735247
+10.068869271842011,,131.0134860385716,Budget,Low,Strong,Specialty,Contraction,Medium,Intensive,Introduction,-0.4308395810335077
+10.785622142167512,18999.0,80.46832925197707,Standard,Low,Strong,Mass Market,,Low,Selective,,-0.3149517197233265
+,5497.0,106.33945903373727,Standard,Low,Strong,Mass Market,Expansion,Low,Selective,Decline,-2.6406919998858207
+-17.595574602338836,2752.0,134.56548082555784,Budget,Medium,Iconic,Mass Market,Contraction,Low,Selective,Introduction,-3.385668980435009
+,17708.0,141.51037818107432,Budget,High,Iconic,Niche,Trough,High,Selective,Introduction,-2.2274685400415954
+16.33653029771496,12320.0,123.972414931309,Standard,Medium,Moderate,Niche,Trough,Medium,Intensive,Introduction,-1.1255670654688474
+-3.832172934250039,12343.0,118.82166527368506,Standard,Low,Weak,Mass Market,Trough,Medium,Intensive,Maturity,-0.7732724721831805
+11.237264545553053,14116.0,111.09234476077266,Luxury,Low,Strong,Specialty,,High,Intensive,Growth,-0.6754353142749618
+-23.515232816252944,9039.0,140.91243070104375,Budget,High,Weak,Specialty,Peak,High,Intensive,Maturity,-1.6449921776603404
+21.823210722952,6099.0,125.12978664279117,Budget,Medium,Iconic,Mass Market,Contraction,High,Selective,Introduction,-1.2181252601451273
+17.64116386338354,2276.0,86.68239401060177,Budget,High,Weak,Niche,Trough,Medium,Selective,Introduction,-0.8997265240379013
+-3.9281657982532465,13003.0,106.13439534520535,Premium,High,Strong,Mass Market,Peak,Medium,Selective,Maturity,-3.2916826241082813
+-13.212882037673197,14261.0,110.48798822601505,Budget,High,Iconic,Mass Market,Contraction,,Intensive,Decline,-0.6723023639547008
+-15.873412453023546,15828.0,89.9544778576529,Budget,,Moderate,Specialty,Peak,High,Selective,Maturity,-1.8905276465597565
+25.589295122912347,4236.0,81.86555688649636,Premium,High,Moderate,Mass Market,Trough,,Intensive,Growth,-2.9896922636933385
+24.597689929340007,16233.0,85.24227150665317,Premium,High,Iconic,Mass Market,Peak,Low,Intensive,Maturity,-2.7716242175432444
+-14.76601638992004,17820.0,135.11479201367854,Luxury,Medium,Strong,Mass Market,Contraction,Low,Selective,Decline,-2.2023250286991107
+-13.640723539432084,16859.0,149.68357726012948,Premium,Medium,Moderate,Mass Market,Trough,High,,Decline,-2.2987730985516315
+-1.7021281012740594,17557.0,99.30983058343509,Premium,Low,Moderate,Specialty,Peak,Low,Selective,Decline,-0.7461786515597573
+-6.322369783932185,13739.0,,Premium,Medium,Iconic,Mass Market,Trough,High,Selective,Introduction,-1.0938274328735096
+,8858.0,131.49315371719848,Standard,Medium,Weak,Specialty,Expansion,Medium,Selective,Growth,
+-0.9558248342867657,10258.0,127.92788623966912,Standard,Medium,Strong,Specialty,Trough,Low,Selective,Growth,-0.957728196152472
+22.79460311397459,10340.0,138.45779035877783,Standard,High,Strong,Specialty,Peak,Medium,Selective,Introduction,-1.1361464378611235
+-1.6389215667714723,17471.0,143.115630533512,Premium,Low,Strong,Niche,Expansion,,Selective,Growth,-3.234329925692244
+-12.321384705808246,11938.0,125.13949225553063,Budget,High,Weak,Mass Market,Expansion,Medium,Intensive,Growth,-3.2442190963352675
+-19.531317246574297,9849.0,94.70228619566237,Luxury,Medium,Moderate,Niche,Expansion,Medium,Selective,Maturity,-1.7711633894389962
+-5.745422134227407,18729.0,96.97506256193958,Premium,Low,Iconic,Specialty,Contraction,High,Selective,Maturity,-1.6175604446468972
+4.530227083554813,18359.0,149.23636746783373,Luxury,Medium,Weak,Niche,Peak,High,Selective,Introduction,-2.909283714668344
+23.023753814762713,1835.0,,Luxury,High,Iconic,Mass Market,Expansion,High,Selective,Maturity,-1.1270917768360595
+-5.010464668846616,14739.0,118.63735739934316,Standard,High,Moderate,Specialty,Expansion,High,Selective,Introduction,-1.384255612093169
+12.035172504629458,7630.0,106.65853628445645,Luxury,High,Strong,Mass Market,Peak,Medium,Selective,Decline,-2.7347064274898445
+-4.833579665190662,3306.0,122.93144212308277,Standard,Low,,Mass Market,Peak,Medium,Selective,Decline,-1.7341247047151143
+-27.735525345604486,13582.0,130.31036631071697,Luxury,High,Weak,Specialty,Contraction,High,Selective,Decline,-2.6103881510956892
+22.970742326330672,4516.0,,,Low,Iconic,Mass Market,Trough,Medium,Intensive,Decline,-3.736781146599368
+-27.8727600399895,,109.66421438543605,Standard,Medium,Weak,Niche,Expansion,Medium,Intensive,Decline,-0.6087387917408535
+-23.89481967027421,12456.0,83.9832038076854,Standard,Medium,Iconic,Mass Market,Peak,Medium,Selective,Introduction,-0.3375930575652579
+16.73278107079932,15151.0,135.90284010987477,Standard,Low,Strong,Niche,Trough,High,Selective,Decline,-0.5990950649648004
+-25.33941095779216,14760.0,83.27983410674935,,Medium,Weak,Niche,Expansion,High,Selective,Maturity,-1.6143343027826114
+16.24036752821253,7118.0,85.41511526470548,Premium,Low,Weak,Niche,Expansion,Medium,Intensive,Decline,-0.8097490094294426
+10.922923437280275,801.0,105.7776410422746,Luxury,Low,Iconic,Mass Market,Peak,High,Intensive,,-1.1297861729901078
+28.544261181450857,17862.0,124.65522454647171,Budget,Medium,Iconic,Niche,Peak,High,Intensive,Introduction,-1.6432731040743462
+-7.8207119454172584,11618.0,99.09571603850617,Budget,Low,Iconic,Niche,Contraction,Low,Selective,Maturity,-1.7965734629259393
+-29.636045507884866,3946.0,111.61142959428844,Budget,Low,Weak,Specialty,Expansion,Low,Selective,Introduction,-2.0949654547863013
+-12.396915793901265,11870.0,125.68466005949935,Luxury,Low,Moderate,Niche,,,Selective,Introduction,-2.654662325461314
+-24.155295657857828,1823.0,103.51208462574328,Premium,Medium,Iconic,Niche,Trough,Medium,Selective,Growth,-3.2877282529909686
+23.363459183965787,11263.0,,Luxury,High,Moderate,Mass Market,Peak,Low,Selective,Decline,-3.327319390826131
+3.222952117324837,15184.0,143.9761705911189,Standard,High,Weak,Niche,Trough,High,Intensive,Maturity,-3.5052303520875663
+-4.351470941974238,932.0,94.22301598051112,Premium,Medium,Iconic,Mass Market,Expansion,Low,Selective,Introduction,-2.391403859211134
+-17.148346530327142,10501.0,104.06378168592256,Standard,Medium,Weak,Niche,Expansion,Low,Selective,Introduction,-2.1434736511318313
+7.718977827877218,17024.0,130.3967207410788,Premium,Low,,Niche,Peak,High,Selective,Introduction,-2.64700524566415
+-26.91999432868273,15374.0,142.78816250156063,Budget,Low,Iconic,Niche,Expansion,High,Intensive,Introduction,-2.2443886384987684
+-11.275567138204217,15310.0,124.86141128377801,Budget,High,Strong,Mass Market,Expansion,,Selective,Growth,-3.0835026437914492
+-8.653050120624044,8523.0,136.94100376003877,Luxury,Medium,Iconic,,Expansion,Medium,Intensive,Maturity,-3.192675297825381
+11.848683416462983,19204.0,88.12758200226646,Premium,Medium,Strong,Specialty,Peak,High,Selective,Introduction,-1.48613250159914
+12.366053289629072,128.0,149.4747137396719,Standard,Medium,Moderate,Specialty,Expansion,High,Intensive,Decline,-3.9158266424567443
+-10.418591011103693,3788.0,145.89480938681868,Budget,Low,Moderate,Specialty,Contraction,High,Selective,Growth,-1.7823335229249926
+23.47523054418891,5776.0,92.94063830591385,Standard,High,Strong,Specialty,Expansion,Low,Selective,Decline,-2.0577843080526446
+26.133868255171187,6045.0,100.24674162235921,Budget,Medium,Iconic,Niche,Expansion,Low,Selective,,-1.7151949379480183
+3.0315367430439437,995.0,142.1377795483388,,Medium,Iconic,,,Low,Selective,Growth,-1.1241265991929348
+-18.738803358351937,18446.0,109.46748669896273,Premium,High,Iconic,Specialty,,Medium,Selective,Maturity,-2.5657861134441013
+-23.37485332310412,7073.0,82.64563327698438,Budget,Medium,Weak,Specialty,Trough,Low,Intensive,Maturity,-3.1181166178996644
+-7.125777262068908,3276.0,105.66838821147147,Premium,Medium,Iconic,Mass Market,Peak,Medium,Selective,Maturity,-1.2424801836351458
+-13.479358357800056,5978.0,92.77724930357995,Luxury,Medium,Moderate,Mass Market,Peak,High,Selective,Introduction,-1.8311947694748332
+14.19286770260399,3374.0,84.73827845425228,Standard,High,Strong,Mass Market,Peak,Medium,Selective,Growth,-2.6826268356303657
+-1.8296608623222639,2674.0,132.8276405198533,Luxury,Low,Strong,Specialty,Trough,High,Selective,Decline,-1.4627092325100555
+24.35714421340964,14184.0,133.30098562764084,Luxury,Medium,Strong,Niche,,Medium,Selective,Introduction,-2.345592607608606
+2.0335538687287666,10982.0,144.2867158439654,Premium,Low,Weak,Niche,Expansion,Medium,Selective,Growth,-3.3507279588520866
+-28.196457308895436,12495.0,,Luxury,High,,Niche,Peak,High,Selective,Introduction,-3.405511308027111
+10.15867141188869,3768.0,128.56357744087177,Standard,Low,Strong,Specialty,Peak,High,Intensive,Growth,
+-28.769560714414688,8074.0,126.22670696991233,Budget,Low,Strong,Specialty,Trough,Low,Selective,Maturity,-2.473926981645641
+-29.898160789907987,13831.0,142.3972879290429,Budget,High,Moderate,Niche,Expansion,High,Intensive,Introduction,-1.5510318846543392
+23.396446918759672,849.0,89.98340818236414,Luxury,Low,Strong,Mass Market,Expansion,Medium,Selective,Introduction,-2.529775737940894
+-14.277896429086693,5354.0,124.37727515012416,Standard,Medium,Iconic,Specialty,Trough,Low,Selective,Maturity,-2.990056274243534
+23.900384709161912,14140.0,114.79297218866881,Budget,Low,Moderate,Niche,Trough,Low,Selective,Decline,-1.8425288329364644
+-19.64348626713857,14716.0,,Standard,Low,Moderate,Specialty,Peak,Low,Selective,Introduction,-0.6769420258043568
+4.570664299819505,11918.0,110.14724575382333,Budget,Medium,Iconic,Specialty,Peak,High,Intensive,Decline,-0.9598888147696654
+-10.078476276913964,17862.0,120.7679943547765,Luxury,Low,Moderate,Niche,Contraction,High,Intensive,Maturity,-3.5908048271639164
+-23.948230350996877,15433.0,88.68814675946956,Budget,Medium,Weak,Specialty,Peak,,Intensive,Introduction,-1.1527397474169527
+-4.52646500249886,15061.0,141.57744988330217,Premium,Medium,Strong,Niche,Peak,High,Selective,Maturity,-3.9969175626120936
+10.420030919044073,9177.0,128.32756158494453,Standard,Low,Weak,Specialty,Expansion,High,Selective,Introduction,-2.6763345685189734
+-2.1050454539894723,271.0,80.0590432845188,Budget,Medium,Weak,Mass Market,Contraction,Low,Selective,Maturity,-0.22416098191863743
+4.349851631725883,,,Standard,Medium,Moderate,Mass Market,Contraction,Low,Selective,Growth,-2.0527661794005807
+,14226.0,146.93050251068598,Premium,Medium,Strong,Specialty,Peak,Medium,Intensive,Maturity,-1.28866619168625
+15.987721119969407,16401.0,92.66731360201838,Budget,Low,Moderate,Niche,Expansion,Medium,Intensive,Growth,-3.468167302975945
+8.263420579460089,6036.0,146.458568964956,Premium,Low,Weak,Specialty,Trough,Low,Selective,Maturity,
+9.078026427599667,9834.0,132.03017280104459,Budget,Medium,Weak,Mass Market,Trough,Medium,Selective,Maturity,-2.10198856948125
+18.520308904182286,,88.26685642336028,,High,Strong,Specialty,Expansion,Medium,Selective,Decline,-1.083129836898014
+7.480159038770111,5175.0,126.64208514405057,Luxury,Low,Iconic,Mass Market,Trough,High,Intensive,Maturity,-0.39105251334726665
+-2.278705316520284,17344.0,,Standard,Medium,Moderate,Mass Market,Expansion,Medium,Selective,Introduction,-2.4275141932636446
+-8.718034372300579,6228.0,,Premium,Low,,Specialty,Peak,Medium,Selective,Maturity,-0.7745802639117314
+-2.9757720075362784,1101.0,138.28588944379322,Budget,Low,Weak,Niche,Contraction,Medium,Selective,Growth,-2.6694640024371963
+8.076148596856505,12728.0,133.7213632644876,Premium,Medium,Iconic,Specialty,Trough,High,Intensive,Decline,
+10.037485856790937,16601.0,97.33252935824017,Budget,Medium,Moderate,Specialty,Contraction,Low,Selective,Maturity,
+23.580714721386776,12152.0,108.86209500981626,Luxury,Medium,Moderate,Niche,Peak,High,Selective,Maturity,-3.2176632644362173
+0.43169733318119086,,,Standard,Low,,Niche,Expansion,Medium,Intensive,Maturity,-2.091570582195395
+-18.959253287832496,18859.0,109.85110985462627,Standard,Medium,Strong,Niche,Contraction,Low,Selective,Introduction,
+2.5731195041848594,,113.02463748398733,Standard,Medium,Moderate,Niche,Expansion,Medium,Intensive,,-1.191462800978655
+-27.42691411249166,1674.0,117.19410227943723,Premium,Low,Strong,Niche,Expansion,Medium,Selective,,-0.4544591794558155
+23.61588812535806,623.0,109.4904563895742,Premium,High,Weak,Specialty,Expansion,Low,Intensive,Introduction,-1.5399801157523352
+-29.812891502079864,17152.0,121.86766389854702,Luxury,Medium,Moderate,Mass Market,Contraction,Low,Selective,Growth,-3.7112288170187573
+-27.921301294819923,18133.0,83.76406230578344,Budget,High,Moderate,Mass Market,Contraction,Medium,Intensive,Maturity,-1.9753015874080893
+-9.281737652290133,1365.0,97.94178732069494,Budget,Medium,Moderate,Specialty,Expansion,Medium,Intensive,,-2.399730251928373
+23.272843066083084,5896.0,86.79434573178034,Budget,Low,Strong,Specialty,,Medium,Intensive,Growth,-3.901109302453872
+10.719492504346867,18156.0,95.69620283787347,Budget,High,Moderate,Specialty,Contraction,High,Intensive,Decline,
+-14.14661594678595,1333.0,85.36518195760834,Budget,Medium,Moderate,Specialty,Expansion,High,Intensive,Introduction,-1.1465436770282418
+-16.03576494638313,19536.0,110.56384819918722,Premium,High,,Specialty,Contraction,Medium,Selective,Maturity,-1.928443962136397
+23.09887031920946,19587.0,90.9961540519333,Premium,Medium,Weak,Mass Market,Peak,High,Intensive,Growth,-2.616727720376079
+15.243172309224938,115.0,148.96717817708515,,Low,Weak,Mass Market,Peak,High,Intensive,Growth,-0.3854495049285336
+-2.7474460105090373,5806.0,138.49388234632372,Premium,High,Iconic,Mass Market,Contraction,Medium,,Growth,-3.3155785303891085
+0.5175731509640542,16131.0,,Budget,High,Weak,Specialty,Peak,Medium,,Decline,-3.194324586843908
+22.471358181696054,15641.0,86.456715022578,Premium,Medium,Weak,Specialty,Contraction,Medium,Intensive,Maturity,-2.545444180057621
+9.296922937608066,12869.0,115.86826750622812,,High,Strong,Niche,Trough,Low,Selective,,-1.432047800700024
+18.05822167802441,2283.0,94.53179786398175,Luxury,Low,Weak,Niche,Trough,High,Selective,Maturity,-2.318212756062765
+7.037334254966993,6694.0,85.59715397925912,Premium,High,Moderate,Niche,Trough,Medium,Selective,Decline,-0.39119172170995054
+-4.360086790952884,286.0,106.31307077309283,Luxury,High,Iconic,Mass Market,Contraction,,Selective,Introduction,-2.8221175729657584
+9.652673779490023,7455.0,104.57595537210948,Premium,Low,Strong,Mass Market,Trough,Medium,Intensive,Decline,-3.265989441123773
+22.197155907657866,5191.0,127.91547693783,Budget,Low,Weak,Specialty,Contraction,High,Intensive,Introduction,-1.4602324569427467
+5.408794398125174,5142.0,102.06098703827975,Budget,Medium,Moderate,Mass Market,Trough,Low,Selective,Maturity,-0.18035457301305025
+-2.018651400958184,16234.0,148.5301313566023,Luxury,High,Moderate,,,Medium,Intensive,Maturity,-2.9242752703742063
+,13549.0,100.59083247428069,Standard,High,Weak,Mass Market,Contraction,Low,Selective,Decline,-0.1451049970704288
+12.656176200993684,,84.54621380717779,Standard,Medium,Moderate,,Contraction,Low,Intensive,Growth,-2.5118948832935426
+11.125521137619387,9949.0,134.39363597513994,Standard,High,Moderate,Niche,Contraction,High,Selective,Maturity,-0.7851185420412778
+-29.9636371068839,16917.0,129.63881593057894,Standard,Medium,Strong,Mass Market,Expansion,Medium,Intensive,Growth,
+26.805135701197578,13682.0,118.24737349452306,Premium,Low,Iconic,Specialty,Peak,High,Selective,Introduction,-3.98024634594459
+26.35381830182927,6306.0,110.6525541942352,,Low,Iconic,Mass Market,Peak,Medium,Intensive,Maturity,-0.18912558022194226
+23.07321559699467,18091.0,103.26746294791016,Standard,Medium,Weak,Mass Market,Contraction,Medium,Intensive,,-1.889262683136661
+29.517981502801085,9333.0,130.41655972078215,Budget,Low,Weak,Specialty,Peak,Low,Intensive,Growth,-2.6140917241242807
+28.879332390734895,19918.0,120.49429547065002,Premium,High,Moderate,Mass Market,Expansion,High,Intensive,Growth,-1.486527057274854
+24.599325232773452,2418.0,130.60229501627424,Luxury,Medium,Weak,Niche,Trough,High,Selective,,-1.7457152071594515
+2.047232122148003,15092.0,93.96139936411171,,,Iconic,Niche,,High,Intensive,,-2.66684045694327
+-0.5399004594403713,15469.0,136.27173981968204,Standard,Low,Weak,Specialty,Expansion,Medium,Intensive,Maturity,-3.014016260214632
+-8.52801007254056,9527.0,140.13844212273372,Budget,High,,Specialty,Trough,Medium,Intensive,Maturity,-3.7553211080899294
+-24.324452113159463,2312.0,137.93565535326826,Luxury,Low,,Mass Market,Contraction,Medium,Intensive,Decline,-0.5523055357692273
+-19.913195645982114,13338.0,105.18601621429929,Budget,Medium,Moderate,Niche,,Medium,Intensive,Growth,-2.71254383501629
+,16265.0,102.51486204346634,Premium,Low,,Niche,Trough,Medium,Intensive,Decline,-1.695692625449782
+-27.998297318916276,19740.0,96.25477824735219,Standard,Medium,Moderate,Specialty,Contraction,Low,Selective,Growth,-1.574098507652586
+29.056546197195473,12339.0,98.6495180200115,Standard,High,Weak,Mass Market,Expansion,Low,,Introduction,-0.9025906856250896
+,7105.0,98.7083638299576,Luxury,Low,Weak,Niche,Trough,High,Selective,Maturity,
+6.987420464593264,18175.0,140.40971816383532,Premium,Medium,Weak,Specialty,Peak,High,Intensive,Maturity,-1.4996647650551678
+-16.2962647023375,4224.0,138.52589475064252,Budget,High,,Niche,Contraction,Medium,Intensive,Growth,-0.6185693320453542
+-5.566524124636118,1209.0,146.85045245137607,Budget,Low,Iconic,Niche,Expansion,Low,Intensive,Maturity,-1.975751198866269
+-24.364269632657923,12200.0,116.44753347271049,Luxury,High,Strong,Mass Market,Peak,Low,Intensive,Growth,-3.816200898124376
+22.350211616066986,3708.0,118.36084322395047,Budget,High,Weak,Specialty,Trough,High,Selective,Growth,-1.057353808959229
+27.19706369495735,18652.0,141.41851825203727,Standard,Low,Strong,Specialty,Contraction,High,Intensive,Decline,-2.0217670591083556
+-18.93539720687278,4729.0,83.24209551071877,Premium,High,Weak,Specialty,Peak,Medium,Intensive,,-2.460097761669887
+15.299934930692466,4314.0,110.54347392282847,Luxury,Medium,Strong,Specialty,Expansion,High,Selective,Maturity,-3.1725693336783096
+,10885.0,91.74610504923965,,High,Weak,Specialty,Expansion,High,Intensive,Introduction,-2.0836164990935266
+-3.9303595008229095,16064.0,143.7572044771813,Standard,,Weak,Niche,Trough,Low,Intensive,Decline,-1.183291139734861
+22.47257719765704,2588.0,141.2127615558413,Premium,,Strong,Specialty,Trough,High,Intensive,Decline,-1.5912602483670404
+-14.326532542772174,12077.0,88.77598655193403,Budget,Medium,Weak,Niche,Trough,High,Intensive,Introduction,-3.843097563292907
+17.088208560141823,6955.0,112.85660811176649,Luxury,High,Iconic,Specialty,Trough,Low,,Decline,-0.3454016041617871
+-28.633465117130594,7560.0,100.56414462089529,Luxury,Low,Moderate,Niche,Trough,High,Selective,Decline,
+-28.782650952419036,2330.0,97.26312672841671,Luxury,Medium,Weak,Specialty,Trough,High,Selective,Introduction,-0.998692383049363
+-10.373358321868686,4885.0,134.19254021436114,Budget,Medium,Moderate,Specialty,Expansion,High,Intensive,Introduction,-0.3229526709972603
+-3.4969702678968737,15616.0,115.81583252543129,Luxury,Low,Strong,Specialty,Trough,Medium,,Introduction,-1.987024338777831
+3.7812958072180436,632.0,80.378265129554,Standard,Medium,Moderate,Niche,Contraction,High,Selective,Introduction,-2.9863675908622658
+-15.430183247323727,3530.0,80.30514554412245,Luxury,High,Weak,Specialty,Contraction,Medium,Selective,Maturity,-2.5263207245083317
+27.14767749228603,,148.69737526369659,Standard,,Moderate,Specialty,Contraction,High,Intensive,Growth,-3.0071611644776786
+-8.097518385247255,5498.0,109.49898900478689,Luxury,Medium,Strong,Niche,Expansion,High,Selective,Introduction,-3.8146587976596416
+29.85868392677552,5548.0,141.33280069483425,Premium,Low,Moderate,Niche,Peak,Low,Intensive,Maturity,-2.9344349398622382
+4.673152544436753,13417.0,128.04307462661885,Premium,Low,Iconic,Mass Market,Trough,Medium,Intensive,Maturity,-3.2802422137492533
+-27.27167451097652,13812.0,140.64664192529457,Luxury,High,Strong,Mass Market,Peak,Low,Intensive,Decline,-0.9286049986971543
+,2006.0,108.14185629133941,Budget,Low,Moderate,Specialty,Expansion,High,Intensive,Maturity,-3.067777003164906
+-14.843939099873676,7261.0,149.76425358269597,Standard,Medium,Iconic,Mass Market,Contraction,Low,Selective,Maturity,-0.9327545776400017
+-13.221120887887288,6449.0,113.71158463609174,Premium,Medium,Weak,Specialty,Contraction,High,Intensive,Maturity,-2.3625621317011767
+-7.744847861032415,8192.0,146.4927050168327,,High,Strong,Specialty,Peak,Low,Selective,Growth,-1.8950721750489135
+19.940545943165887,18063.0,133.33161645455505,Standard,Medium,Weak,Specialty,,Low,,Growth,-2.5765179202441266
+26.937915573824654,7740.0,117.74835770493033,Standard,High,Strong,Niche,Expansion,Low,Selective,Introduction,-0.29011815849921563
+-16.85895639930252,4605.0,,Budget,Medium,Iconic,Niche,Trough,Low,Selective,Maturity,-2.7953526150639245
+-27.433976007051783,15390.0,142.44157464004118,Luxury,Medium,Weak,Mass Market,Trough,Low,Selective,Growth,-0.3470339937616078
+28.829428934143387,5988.0,147.59407955622976,Luxury,High,Iconic,Specialty,Expansion,Medium,Selective,Decline,-2.6364218883184796
+15.792308640659847,7062.0,131.58183755070226,Luxury,Low,,Mass Market,Trough,Medium,Selective,Introduction,-3.8699285931075758
+,19857.0,88.49469792602565,Luxury,High,Weak,Niche,Contraction,Low,Intensive,Decline,-1.2517110592694682
+-25.911190818096347,8860.0,120.68021824792424,Budget,High,Strong,Specialty,Contraction,High,Intensive,Growth,-0.985554277779225
+20.834033741354872,7050.0,91.144504287983,Standard,Medium,Strong,Niche,Contraction,Medium,Selective,Decline,-3.9625837261481602
+21.602690906195065,16180.0,119.89590445550058,Luxury,Low,Iconic,Specialty,Trough,Low,Selective,Maturity,-2.316007738166264
+20.45843303529587,3002.0,104.91540251221596,Premium,Medium,Strong,Mass Market,Expansion,Low,Selective,Introduction,-0.8627626777689943
+24.69443563403231,9447.0,148.03111425168933,Premium,Low,Moderate,Specialty,Peak,,,Decline,-1.2019151839306303
+-20.438343158001363,6870.0,142.42574780624125,,Low,Strong,Mass Market,Contraction,High,Selective,Growth,-3.996915727085058
+-10.29972339126584,15319.0,126.5506719736952,Standard,High,,Niche,Contraction,Medium,Intensive,Introduction,-2.0982500743012054
+-28.15508732180822,7771.0,98.4012641578218,Premium,Low,Strong,Niche,Peak,Low,Intensive,Growth,-2.4278056892650373
+-4.985724679047735,,124.36045369188713,Luxury,High,Iconic,Niche,Peak,High,Intensive,Decline,-2.7570562660162548
+23.75927861545061,19751.0,90.62872490963547,Premium,Low,Iconic,Mass Market,Contraction,Low,Selective,Maturity,-1.1462094387969306
+-24.261779303878075,9166.0,81.55399520609318,Premium,Low,Iconic,Niche,Peak,,Selective,Introduction,-1.524963644125922
+26.845812040813783,14936.0,142.25395510645956,Luxury,Low,Moderate,Specialty,Contraction,Low,Selective,Introduction,-3.8443969981572637
+19.596905188386856,3437.0,93.15498738407194,Premium,Medium,Weak,Mass Market,Expansion,Low,Selective,Maturity,-3.3891727287595828
+23.257934488714888,19836.0,97.43073045133124,Budget,Low,Strong,Niche,Expansion,High,Selective,Decline,-2.3565364296966926
+-10.663165951951825,10398.0,94.51703812047587,Budget,Low,Moderate,Specialty,Trough,Medium,Selective,Decline,-0.756015084976184
+-12.337636916056201,563.0,135.77815500997272,Luxury,Low,Strong,Niche,Expansion,Low,Selective,Maturity,-3.9726808099291944
+-9.054289591621544,19014.0,98.38670784075174,Standard,High,Moderate,Specialty,Peak,Low,Intensive,Introduction,-3.3751406431930304
+5.842895396026449,8981.0,138.92648474071362,Premium,Medium,Strong,,Peak,High,Selective,Introduction,-3.778405750730943
+26.968109641613196,15413.0,137.65535621837483,Premium,Low,Weak,Mass Market,Expansion,High,Intensive,Decline,-2.3580051393391397
+4.508529773099482,2599.0,134.6934009873591,Luxury,,Weak,Niche,Peak,High,Selective,Introduction,-1.8378127676489298
+-15.444802295300047,8149.0,119.0233785313669,Luxury,Low,,Niche,Contraction,,Selective,Growth,-2.7281566410051297
+-5.8403292501450785,6192.0,83.67969591952736,Standard,High,Strong,,Trough,High,Selective,Introduction,-1.225460520064062
+29.51443789488774,6074.0,105.0026907941798,Luxury,Low,Moderate,Mass Market,Peak,,Selective,Maturity,-1.8682007463976946
+-28.46172652789597,8008.0,81.740280901897,Premium,Medium,,Specialty,Trough,Low,Selective,Growth,-1.1342623479033138
+24.185245012080188,8616.0,97.49986084697787,Standard,Medium,Weak,Mass Market,Contraction,Low,Intensive,Maturity,-1.6629967290847079
+-11.156654257581849,4061.0,122.8059035061159,Standard,Low,Strong,Specialty,Peak,Medium,Intensive,,-1.7739965639575774
+-17.26645835734415,12451.0,104.99075292740255,Premium,Medium,Strong,Niche,Expansion,High,Intensive,Growth,
+-15.221598009430984,,121.62714225321702,Standard,Low,Strong,Mass Market,Peak,,,Introduction,-2.24248912706675
+-21.473542287235787,3376.0,113.79303588349384,Luxury,Medium,Iconic,Mass Market,Expansion,High,Selective,Decline,-2.654734490360078
+-15.286269962635188,860.0,82.72224967513003,Luxury,Low,Moderate,Mass Market,,High,Selective,Decline,-3.4102865611701283
+15.197027646094071,4412.0,135.28716783944697,Premium,Low,Moderate,Niche,Expansion,Low,Intensive,Introduction,-2.3279127735470504
+-10.570753561649553,3395.0,108.91550383373851,Standard,Low,Weak,Mass Market,Contraction,Low,Intensive,Introduction,-0.33075883505585146
+-7.499375093872803,11956.0,92.63568077270588,Premium,High,Iconic,Mass Market,Trough,Medium,Selective,Maturity,-3.3024544797920097
+-19.993932162307587,3683.0,136.91505919694748,Premium,Medium,Strong,Specialty,,Medium,Intensive,Maturity,-0.34690787751312646
+17.024217447822522,2111.0,139.75671762902525,Standard,Medium,Strong,Niche,Expansion,,,Growth,-2.436816120904715
+-16.28920068006864,8943.0,116.84631141696475,,Low,Strong,Specialty,Peak,Medium,Selective,Introduction,-3.2244202369134705
+5.100403166154798,19769.0,127.33849338541671,Luxury,High,Iconic,Specialty,Expansion,Medium,Selective,Introduction,-1.246242127442605
+-22.5854673624665,9028.0,126.62998454415438,Luxury,Medium,Moderate,Specialty,Contraction,Medium,Selective,Introduction,-0.8305253897270699
+-22.79389822846799,19948.0,142.29427034683232,Premium,High,Weak,Mass Market,Trough,Medium,Selective,Decline,-0.3902560206064418
+29.950373547903304,17081.0,133.87772610564429,Budget,Medium,Moderate,Specialty,Peak,Low,Selective,Introduction,-2.0457099750699945
+0.33747121823568804,19139.0,145.68432847723722,Budget,Medium,Moderate,,Trough,Medium,Intensive,Growth,-1.1995064020687325
+22.813999655432013,8750.0,106.98574053980556,Luxury,Low,Strong,Specialty,Contraction,Medium,Selective,Introduction,-2.528793292385023
+28.942776989793806,7259.0,147.67612430150677,Premium,High,,Mass Market,Contraction,Medium,Intensive,Decline,-2.1532199171962114
+-18.506607418211964,14251.0,,Budget,Medium,Iconic,Mass Market,Peak,Medium,Selective,Growth,-0.6091298868902908
+-18.97373403561258,1385.0,86.94645607715192,Budget,Medium,Strong,Specialty,Peak,Medium,Intensive,Maturity,-0.9766189821692044
+-3.8886133701440215,3615.0,89.83728237252271,,Medium,Moderate,Mass Market,Trough,Low,Selective,Growth,-0.9686641674067862
+21.86510310481342,19392.0,133.20264804978314,,Medium,Strong,Mass Market,Contraction,Medium,Intensive,Maturity,-3.454248362166492
+21.590963322973536,9864.0,129.90166511653717,Standard,High,Iconic,Niche,Trough,Medium,Intensive,Maturity,-3.8849045317532385
+18.42208131427985,16756.0,149.95622285484114,Premium,Low,Strong,Niche,Expansion,,Selective,,-3.032044948060658
+1.5973502176717815,1977.0,,Standard,Medium,Weak,Niche,Peak,High,Selective,Growth,-3.6830395421362936
+-22.248408145659177,7553.0,120.20820150171303,Premium,Low,Weak,Mass Market,Expansion,Low,Intensive,Growth,-3.3363104684218414
+16.099996966920017,9749.0,140.3955141435316,Standard,Medium,Iconic,Specialty,Trough,High,Intensive,Introduction,-2.9816479699901484
+27.492459276779506,19275.0,81.3358553378199,Luxury,Medium,Iconic,Mass Market,Contraction,,Intensive,Introduction,-0.9177869665842264
+26.600529867301013,18761.0,117.51950320401835,Premium,Low,Iconic,Specialty,Trough,Medium,Intensive,Introduction,-1.419581646263873
+-17.616170676512635,17303.0,118.36631560562765,Standard,Low,Weak,Mass Market,Peak,High,Intensive,Maturity,-0.28551967188294514
+-23.538085337610532,17852.0,88.3962289495171,Luxury,Low,Weak,Specialty,Peak,High,Intensive,Introduction,-3.7254033636323634
+,16809.0,85.19733814944925,Luxury,Low,Weak,Niche,Trough,High,Selective,Decline,-0.39119008546196543
+-1.5947057929138566,8492.0,,Budget,Low,Strong,Mass Market,Contraction,Low,Intensive,Maturity,-1.8139552836915613
+-18.536006414385987,12306.0,,Premium,Medium,Iconic,Niche,Peak,Medium,Selective,Growth,-3.44911122178645
+18.477259979224655,19751.0,140.37462751005532,Standard,Medium,Strong,Mass Market,Expansion,Medium,Intensive,Growth,-1.5122552409999424
+13.474232573389017,527.0,122.69544419825273,Standard,Low,Strong,Niche,Trough,High,Intensive,Maturity,-3.3790881171776346
+-9.821430126511224,6594.0,,Premium,Low,Iconic,Specialty,Contraction,Medium,Selective,Decline,-0.6342782458090457
+-28.247093723648423,17181.0,144.48838243234223,Budget,Low,Weak,Niche,Peak,High,Intensive,Maturity,-3.0322122422582583
+4.2531743916192255,8781.0,132.85686745365564,Luxury,High,Moderate,Mass Market,Trough,Low,Intensive,Introduction,-0.3121666599598427
+5.025468015316278,19544.0,129.21561584365335,Premium,High,Weak,Niche,Trough,Low,Selective,Decline,-3.64447351953412
+,19776.0,148.58852645263542,Luxury,High,Iconic,Specialty,Trough,High,Selective,Growth,-3.384655181460969
+9.45343827273664,9947.0,95.11485999699553,Standard,High,Moderate,Mass Market,Contraction,Low,Selective,Growth,-3.374189963534345
+-24.99172646842714,12274.0,139.8864342278875,Standard,Low,Iconic,Niche,Contraction,Low,Intensive,Decline,-0.7495524688484734
+-2.158808357306288,767.0,141.22786141944482,Luxury,Low,Strong,Niche,Peak,Low,Selective,,-3.118116554394317
+28.67808951441136,748.0,126.54692840090081,Standard,Medium,Iconic,Mass Market,Contraction,Low,Selective,Growth,-0.6095734692693573
+3.3823654578478113,17359.0,83.17817669874763,Premium,High,,Specialty,,Medium,Intensive,Decline,-2.671729839820389
+-21.185855923919938,12384.0,82.48777212008609,Luxury,Medium,Moderate,Mass Market,Peak,Medium,Selective,Growth,-2.6315980360333446
+19.531469813724293,15264.0,,Premium,High,Moderate,Mass Market,Trough,Medium,Intensive,Maturity,-2.7053374433422466
+-1.570667461757992,5837.0,146.57399628426649,Budget,Medium,Strong,Specialty,Peak,Medium,Selective,Introduction,-0.5349538577338184
+8.010956082662211,4859.0,104.22580356920149,Luxury,Low,Moderate,Niche,Expansion,Medium,,Maturity,-2.4594131392148335
+7.807132620263786,9327.0,111.47399058380063,Luxury,Low,Iconic,Niche,Peak,Medium,Intensive,Growth,-3.318460681767635
+-2.563444631080923,13809.0,108.98371730567528,Luxury,Low,Moderate,Specialty,Contraction,Low,,Maturity,-0.9229721854014086
+-1.0568376894539604,9655.0,107.26914958918192,Premium,Medium,Iconic,Mass Market,Peak,Low,Intensive,Growth,-3.500896214361705
+25.66924807630614,4671.0,100.76865428787366,Standard,Medium,Moderate,Mass Market,Expansion,Medium,Intensive,Introduction,-2.2644513198207727
+,14635.0,102.77657398098671,Budget,Low,Weak,Niche,Trough,Low,Intensive,Introduction,-0.7097728898702713
+-3.9377156410781353,2805.0,119.69873395874103,Luxury,High,Weak,Specialty,Trough,,Selective,Growth,-2.244965641509026
+1.0692684502310996,8713.0,107.69591537679796,Standard,Medium,Weak,Specialty,Trough,Low,,Introduction,-0.5020840719779991
+0.6134669464062874,3517.0,122.36785620499754,Budget,,Moderate,Mass Market,Expansion,High,Intensive,Maturity,-3.925589281627861
+-26.35026828599068,5338.0,106.51825826328852,Standard,,Moderate,Mass Market,Contraction,,Intensive,Decline,-0.8289221939795595
+28.71498414066111,17471.0,148.43356454258384,Standard,Low,Iconic,Mass Market,Trough,High,Intensive,Decline,-3.2657695396771107
+21.368731685638153,,125.78018701261847,Budget,Medium,Strong,Specialty,Contraction,Medium,Selective,Decline,-1.8254241050133757
+26.881220116239227,537.0,145.92186667799893,,Low,Strong,Niche,Contraction,High,Intensive,Growth,-1.5040879481736322
+17.01911366176674,16390.0,137.91458221943415,Luxury,Medium,Iconic,Specialty,Expansion,Low,Intensive,Introduction,-2.0137156122331277
+-28.93662315575311,13734.0,119.48441278045622,Standard,High,Strong,Niche,Trough,Medium,Intensive,Maturity,-3.9739434613320923
+8.474596245598804,19555.0,139.68052734317115,Premium,Medium,Weak,Mass Market,Trough,Medium,Selective,Maturity,-2.071889345422243
+24.307427016563537,3543.0,91.29983333172302,Premium,Medium,Iconic,Niche,Expansion,High,Intensive,Growth,-3.3522287338537877
+0.20970243003007027,9202.0,84.08163860656296,Budget,Medium,Iconic,Mass Market,Trough,High,Selective,Growth,
+-24.99164083361157,9699.0,95.63154971164096,Premium,High,Weak,Specialty,Contraction,Low,Intensive,Growth,-3.0176500647160363
+,7025.0,143.30268271173182,Premium,Medium,Weak,Mass Market,Peak,Medium,Intensive,Introduction,-0.9533124000897062
+-21.081613765803873,1061.0,138.70646204034153,Luxury,Medium,,Specialty,Peak,Medium,Intensive,Growth,-2.9582486501078704
+-26.227935985424434,12161.0,123.76983173300071,Premium,High,Strong,Specialty,Expansion,High,Intensive,Introduction,-2.627693842916627
+12.563695583392473,6822.0,127.73817942197275,Standard,Low,Iconic,,Trough,Low,Selective,Introduction,-1.9116453083967682
+-24.96551355027021,,143.32404088573963,Premium,Medium,Iconic,Niche,,High,Selective,Decline,-1.8668342879479956
+0.3891128865497393,8843.0,,Standard,Low,,Niche,Peak,,Selective,Growth,-1.579946947401472
+-24.2376011582257,13998.0,113.71098503291833,Budget,High,Weak,Specialty,Peak,,Selective,Growth,-2.197406181872722
+2.2058297859465057,550.0,87.80902007562793,Standard,Medium,Iconic,,Trough,High,Selective,Maturity,-2.8381813309086072
+26.101952308421374,7133.0,114.67837073568805,Luxury,Medium,Moderate,Niche,Trough,Low,Selective,Maturity,-3.1710214934276117
+-6.138939579512915,12995.0,84.60130948475864,Luxury,High,Iconic,Mass Market,Trough,Medium,Intensive,Growth,-3.8006731656541834
+10.978491940092944,7376.0,103.8830592495253,Standard,High,Weak,Specialty,Contraction,Medium,Intensive,,-1.6532859587352262
+-13.21730220719408,16981.0,125.03045002854753,Standard,Low,Strong,Niche,Peak,Low,Selective,Introduction,-2.407622853326558
+-27.617996294343435,3499.0,123.25121044832702,Standard,High,Iconic,Niche,Expansion,Medium,Intensive,Decline,-0.24212434803772842
+-26.574177244836758,9325.0,80.27254408752941,Standard,Medium,Weak,Niche,Expansion,,,Growth,-1.5331829331023683
+-9.152414521808161,17279.0,131.017163761986,Budget,High,Moderate,Specialty,Peak,Low,Selective,Maturity,-3.1851853886845882
+4.101696739761138,17393.0,122.34803694296745,Premium,Low,Weak,Mass Market,Trough,Low,Selective,Decline,-3.0608022199547147
+-2.75356963021369,2108.0,145.34123803186725,Premium,Low,Weak,Specialty,Expansion,Medium,Selective,Maturity,-2.6028462392536706
+28.021727002975595,,113.28697379672423,Luxury,High,Iconic,Specialty,,High,Selective,Decline,-1.6753891491503814
+-16.816664850383468,16839.0,94.7324983969438,Budget,High,Iconic,Mass Market,Contraction,Medium,Selective,Decline,-2.7292365971008117
+-5.448443722122011,10443.0,137.13037143312027,Luxury,Low,Strong,Specialty,Peak,Medium,Selective,Decline,-3.6845045077787044
+,10780.0,124.42561351393314,Standard,High,Strong,Niche,Trough,High,Intensive,Maturity,-3.0907650683759345
+-11.222895577532743,3783.0,123.28742414998788,Premium,Low,Iconic,Niche,Contraction,Low,Intensive,Introduction,-0.2389823765078849
+-1.334168933844719,1512.0,134.57048184849353,Standard,High,Strong,Niche,Expansion,High,Selective,Decline,-0.37704123963004266
+2.2884980487849447,5852.0,133.2065374792294,Premium,Medium,Moderate,Mass Market,Peak,Low,Selective,Introduction,-1.0994486438991204
+3.0259502627569006,10943.0,146.37545488356113,Luxury,Medium,Iconic,Mass Market,Expansion,High,Selective,Decline,-1.6578726398710524
+16.89748148348319,1117.0,122.88852477978091,Luxury,Medium,Iconic,Niche,Expansion,Low,Intensive,Introduction,-0.4044959664942973
+-27.804144561932652,3499.0,147.15885429077525,,Medium,Weak,Niche,,Medium,Selective,,-3.631361577909396
+7.076758557641014,5248.0,98.17467210321854,Budget,Low,Iconic,Mass Market,Peak,High,Selective,Decline,-2.8798775667219676
+8.128514605854633,1475.0,104.31891418490238,Budget,High,Moderate,Niche,Contraction,High,Selective,Maturity,-3.6789730504827913
+16.31006944569871,9550.0,127.57928830659975,Budget,Low,Iconic,Mass Market,Trough,Low,Intensive,Introduction,-0.7922945130706767
+-5.279818714315493,16984.0,146.99154017489462,Standard,Low,Strong,Niche,,Medium,Selective,Decline,-0.37293185939033346
+19.705067923754925,19262.0,83.65516764809828,Budget,,Weak,Niche,Contraction,High,Selective,Growth,-2.281431357297295
+20.440783770836987,11195.0,144.828706443628,Budget,Low,Weak,Niche,Expansion,High,Intensive,Introduction,-1.8414219934764406
+-24.011237727285025,19784.0,120.44618456005901,Standard,Medium,Moderate,Niche,Expansion,High,Selective,Introduction,-2.6588785295099195
+13.539542334487415,,,Luxury,Low,Moderate,Niche,Expansion,,Intensive,Maturity,-0.2770618621002119
+1.4928576749409785,5118.0,112.75979258897289,Luxury,High,Weak,Mass Market,Expansion,Low,Selective,Introduction,-1.881274907971584
+-10.828975887697212,12873.0,125.7576728404704,Budget,High,Strong,Specialty,Contraction,Low,Intensive,Decline,-3.205891945086298
+12.602270852667601,18691.0,115.01494737354156,Standard,Medium,Weak,Niche,Contraction,,Intensive,Maturity,-3.829656562384305
+-5.810720472407155,16529.0,126.00364132606029,Budget,Low,Weak,Specialty,Trough,Low,Selective,Growth,-2.1469638310590726
+24.700666877904375,121.0,107.16424844010169,Standard,High,Strong,Niche,Peak,High,Intensive,Introduction,-2.153304681661962
+7.703041849887967,551.0,,,,Strong,Specialty,Expansion,Low,Selective,Decline,-3.803844937185832
+17.543442034458415,16997.0,140.00925553006914,Budget,Low,Moderate,Mass Market,Peak,Medium,Intensive,Introduction,-3.8752825932797617
+-17.008617418722345,,96.58801224279642,Luxury,Medium,Strong,Mass Market,Expansion,Low,Selective,Growth,-3.137962849390429
+16.001412655937223,11192.0,136.1017104599491,Budget,Low,Weak,Specialty,Expansion,Low,Intensive,Growth,-0.269099090227805
+-25.172415300534634,145.0,133.16452433634186,Standard,Medium,Strong,Niche,Trough,High,Selective,Maturity,-0.5914546617363681
+12.512079884873629,15680.0,87.98767083403123,Premium,Medium,Strong,Mass Market,Contraction,Low,Intensive,Maturity,-3.8316192447694686
+-20.460023290827387,17756.0,120.02877472086713,Luxury,Medium,Iconic,Specialty,Expansion,High,,Introduction,-3.4515331517472134
+-23.940073086825546,13263.0,118.36275483679097,,High,Weak,Mass Market,Expansion,High,Selective,Introduction,-3.9822799973727565
+27.07731685756889,13060.0,87.43783821844083,Standard,High,Weak,Mass Market,Contraction,,Intensive,Introduction,-3.3744834777904353
+-21.178056177569236,19684.0,132.77726167325807,Premium,Low,Iconic,Mass Market,Contraction,Low,Intensive,Maturity,-0.4320871169682694
+-9.831806028916429,15485.0,89.45658217162342,Premium,High,Weak,Specialty,Contraction,Medium,Intensive,Maturity,-3.7658312099517284
+12.1119658801465,10370.0,106.24706477291032,Standard,Medium,Iconic,Mass Market,Trough,Low,Intensive,Growth,-1.7600840114005303
+13.583770825624455,13549.0,97.06437285640465,Standard,High,Moderate,,Contraction,Medium,Intensive,Maturity,-0.9989800618157822
+-15.061504711459254,15753.0,81.88903315964903,Premium,Low,Strong,Mass Market,Peak,High,Selective,Growth,-0.7406692970414954
+17.039944383581883,16631.0,88.21051442021076,Standard,Low,Moderate,Niche,Trough,High,Intensive,Maturity,-2.7080657357258557
+24.03261486698458,8586.0,118.9190416100236,Luxury,High,Weak,Niche,Peak,High,Intensive,Decline,
+-16.78677025202815,12175.0,123.98377656638449,Luxury,Low,Moderate,Specialty,Trough,Medium,Selective,Maturity,-3.6150533035596393
+13.707685072874995,19028.0,137.75744559043844,Standard,Medium,Iconic,Mass Market,Trough,Medium,Selective,,-1.361334628025431
+21.405705569098707,8065.0,121.52469059330245,Budget,Low,Iconic,Specialty,Peak,High,Intensive,Introduction,-3.926477898946163
+26.043690043409953,951.0,122.61407956466562,Budget,Medium,Iconic,Niche,Expansion,Low,Intensive,Growth,-0.5518447215408466
+13.442953553568827,13259.0,,Luxury,Low,Iconic,Mass Market,Trough,High,Intensive,Decline,-1.627521996153845
+-0.0378468620613468,6107.0,96.13277618748045,Budget,High,Strong,Niche,Expansion,High,Intensive,Introduction,-0.17485388336734164
+-12.320685740610699,19402.0,118.67419646273811,Standard,Low,Weak,Niche,Expansion,Low,Selective,Maturity,-2.027521296232564
+17.94127590062341,2175.0,134.9047865470461,Luxury,High,Weak,Mass Market,Peak,Medium,Selective,Growth,-1.9459939846799683
+-3.0133328850979595,,140.9648662217276,Premium,Medium,Weak,Niche,Expansion,Low,Selective,Growth,-0.8354631891352913
+-11.241955217668107,15978.0,147.36908784939294,Budget,Low,Iconic,Mass Market,Peak,High,Intensive,Introduction,-2.192130753830231
+-15.1872046460225,3519.0,,Premium,High,Strong,Mass Market,Trough,Low,Selective,Introduction,-1.6962138973272851
+-27.245880155399266,14813.0,116.94781769275583,Standard,High,Moderate,Mass Market,Contraction,Medium,Selective,Decline,-0.9391886457354834
+-5.702495008173464,12234.0,149.15498703603726,Budget,High,Iconic,Specialty,Expansion,Medium,Selective,Growth,-1.2064487213234
+13.038838901578352,6512.0,130.0588245225748,Premium,Low,,Specialty,Expansion,High,Intensive,Introduction,-0.553663301604137
+8.891867698534838,11767.0,122.43937126938926,Budget,,Iconic,Niche,Contraction,High,Intensive,Decline,-2.5963112861897413
+10.581862936432664,2078.0,136.58451435149416,Premium,High,Strong,Specialty,Peak,Medium,Selective,Decline,-3.066991761191485
+19.742744624966505,16942.0,120.67058807065314,Budget,Medium,,,Trough,Medium,Selective,Maturity,-0.8159469673590283
+-28.369360799871547,3834.0,104.59865219074356,Standard,Medium,Strong,Mass Market,Expansion,High,Intensive,Decline,-2.037903948625339
+25.30283333680616,11787.0,134.0030179939656,Standard,Medium,Moderate,Mass Market,Peak,Medium,Intensive,Introduction,-1.7757955047965135
+-20.589423615940028,18490.0,89.90281856985119,,Medium,Strong,,Peak,Medium,Intensive,Maturity,-1.6587820870470606
+13.578818224079875,13078.0,149.7999400769845,Standard,Low,Moderate,,Expansion,Medium,Intensive,Growth,-1.8162306096138892
+2.5553026613366825,476.0,108.52825971684348,Standard,Medium,Iconic,Specialty,Peak,High,Selective,,-1.2375793688199908
+-11.980855217747074,5511.0,87.40012502415408,Luxury,High,Weak,Niche,Expansion,Medium,,Introduction,-2.628833912702788
+-7.724811061718729,12919.0,143.57365954379736,Standard,High,Strong,Specialty,,Medium,Selective,Maturity,-2.539060703425178
+-21.608977426304534,6129.0,102.92469215554569,Standard,Medium,Weak,Specialty,Trough,High,Intensive,Maturity,
+-24.581730903944365,17525.0,149.0697788660372,Premium,High,Weak,Mass Market,Contraction,High,Selective,Decline,-0.3117370659609735
+-4.998766942260854,15573.0,80.76292517279145,Luxury,High,Moderate,Niche,Trough,Medium,Intensive,Introduction,-3.4654294523084084
+29.761321697944105,14669.0,142.2213658999013,Luxury,Low,Iconic,Niche,,Medium,Intensive,Maturity,-1.2195584117209224
+-4.154422879207992,291.0,86.4786064594709,Standard,High,Moderate,Specialty,Expansion,Low,Selective,Maturity,-3.000258468849263
+4.98458687338848,16633.0,98.90069823791453,Budget,Medium,Moderate,Specialty,Contraction,Low,Intensive,Decline,-0.7008828238823805
+-7.481949386775643,,118.74927574824895,Luxury,High,Strong,Specialty,Peak,High,Intensive,Growth,-3.4292078875780323
+9.708522298104647,12707.0,145.45969912041045,Luxury,Low,Moderate,Mass Market,Peak,Medium,Selective,Growth,-0.24543078112166494
+-28.50085852080057,15857.0,149.43951070806398,Budget,High,Weak,,Contraction,High,Intensive,Maturity,-2.204095268449064
+20.878436350133043,7936.0,125.43291704777789,Standard,High,Moderate,Niche,Peak,High,Intensive,Decline,-1.1176035170910712
+-11.89368208524759,17234.0,149.23523387588773,Budget,High,Iconic,Niche,Peak,,Intensive,Maturity,-3.2705106770234025
+6.354401558980825,19951.0,109.73063409881411,Premium,Low,Weak,Specialty,Trough,High,,Maturity,-3.460652070972987
+14.116792061865702,3409.0,114.37498038588635,Luxury,Low,Iconic,Niche,Contraction,Low,,Maturity,-0.3079074975694982
+-11.649938610626226,10847.0,111.66305626137375,Standard,High,,Niche,Trough,High,Intensive,Introduction,-2.1399970349325343
+-23.756514429401353,18572.0,112.1399100898171,Luxury,Low,Iconic,Specialty,Contraction,Low,Selective,Maturity,-2.425879669572321
+3.0827716617315843,16795.0,85.04695821156471,Standard,High,Moderate,Specialty,Trough,High,Intensive,Introduction,-2.7870981168521682
+4.811751817246552,6567.0,108.3033116173699,Budget,High,Strong,Niche,Expansion,Low,Intensive,Decline,-3.2039992683169465
+29.62147685357003,9229.0,135.6785249950799,Standard,Medium,Strong,Niche,Contraction,High,Intensive,Maturity,-1.6895563562660643
+4.660887031464327,4941.0,100.5981732196905,Premium,High,Strong,Mass Market,Peak,Medium,,Growth,-2.95166480860869
+28.658837431605235,6334.0,104.95518634891793,Budget,High,Strong,Mass Market,Expansion,High,Selective,Growth,-3.36348832618834
+24.232437123100063,16873.0,113.45609666197488,Premium,Medium,Moderate,Specialty,Contraction,Medium,Intensive,Decline,-0.5059128166548454
+11.498237962907254,8718.0,128.79926867481274,Budget,High,Strong,Niche,Expansion,High,Selective,Introduction,-1.5890253565313084
+6.540043693363359,14915.0,110.36563578541151,Budget,Medium,Strong,Mass Market,Trough,High,Selective,Growth,-2.044837929395123
+-20.73966070162048,14161.0,135.22555291089574,,Low,Moderate,Mass Market,Expansion,High,Selective,Introduction,-0.6582412180479249
+6.590302414702272,7971.0,97.5557678878051,Standard,Low,Weak,Mass Market,Trough,Medium,Intensive,Introduction,-1.6824218448453716
+4.899748932824487,15537.0,82.09266517497615,Standard,Medium,Iconic,Niche,Contraction,Medium,Selective,Introduction,-1.8570568182606908
+22.423054311999962,748.0,105.56589868481775,Budget,Low,Strong,Mass Market,Trough,Low,Intensive,Decline,-2.360893681910289
+21.943847731101826,19637.0,88.5170083453536,Standard,,Strong,Niche,Contraction,Medium,Selective,Maturity,-3.214787967747209
+10.312022564685094,17492.0,81.82201444579748,Standard,Low,Strong,Niche,Expansion,High,Intensive,Growth,-2.303048713094717
+18.231716156902742,4355.0,115.90792653856593,Luxury,Medium,,Mass Market,,Low,Selective,Decline,-1.4130859972860406
+5.6086727002818435,5423.0,126.80510195961219,Luxury,Medium,Strong,Niche,Trough,High,Selective,Growth,-3.6182595641088957
+-10.510548012296578,13892.0,94.48990445686448,Premium,High,Weak,Niche,Expansion,High,Selective,Maturity,-1.98187008416375
+18.392775550802085,990.0,103.41071774122065,Standard,High,Iconic,Niche,Peak,High,Intensive,Introduction,-0.13395020788474366
+-10.972659721411365,788.0,124.61103766626118,Budget,Medium,Weak,Specialty,Trough,Medium,Intensive,Decline,-2.1507374807135164
+-25.910334848884244,5321.0,101.01067854172078,Premium,Low,Strong,Specialty,Expansion,Medium,Intensive,Introduction,-3.3710913911120803
+-22.84721250586263,12906.0,129.07258652063132,Standard,High,Iconic,Specialty,,Medium,Intensive,Maturity,
+-1.4494003061695047,18297.0,,Luxury,Low,Iconic,Mass Market,Trough,Low,Selective,Growth,
+-21.19959387395796,2121.0,84.67071893486971,Luxury,,Weak,Niche,Contraction,Medium,Selective,Decline,-1.0814111820065722
+15.414065128832156,4877.0,103.00679949776683,Premium,Low,Weak,Niche,Peak,High,Selective,Decline,
+24.472555610883205,18591.0,81.0935535961604,Standard,,Strong,Specialty,Contraction,Medium,Intensive,Maturity,-0.11648967072269745
+15.267409204645396,16621.0,149.65674701333143,Luxury,Medium,Strong,,Trough,Medium,Intensive,Growth,-1.5432997128392758
+2.256803313356805,18708.0,82.80149180803441,Standard,High,Weak,Mass Market,Peak,High,Selective,Maturity,-1.1758777041336326
+25.3647096039619,,106.16601991083978,Luxury,High,Iconic,Mass Market,Contraction,,Selective,Introduction,-3.5164925026650664
+7.311953439541341,7030.0,108.58171774350173,,High,Iconic,Niche,Contraction,Medium,Intensive,Decline,-0.11532756735665561
+15.612816380322712,9094.0,143.98652471948247,Standard,High,Moderate,Specialty,Contraction,High,Intensive,Maturity,-2.2240978651371432
+-0.8747380220945757,7301.0,94.16547831377167,Standard,High,Iconic,Mass Market,,High,Intensive,Decline,-1.515392564109972
+-20.67888771541946,12945.0,133.07153702939598,Standard,Medium,Strong,Specialty,Peak,Low,Intensive,Maturity,-2.0201152942851546
+28.840030841296866,7389.0,127.29084359182247,Luxury,Low,Strong,Specialty,Expansion,Low,,Maturity,-3.1744982883667134
+28.053288766806425,3901.0,127.05184345747367,Budget,High,Weak,Mass Market,Expansion,High,Selective,Introduction,-2.2450828567217576
+-3.071961120200754,1658.0,81.51753605466344,Luxury,Medium,Moderate,Mass Market,Peak,High,Intensive,Maturity,-0.26622558261258567
+-4.375615341973699,6982.0,141.96945542439278,Budget,Medium,Strong,Mass Market,Expansion,Medium,Intensive,Introduction,-1.4036773090149097
+-3.538746712350463,3975.0,145.59244118597206,Standard,Low,Weak,Mass Market,Expansion,Medium,Intensive,,-3.669994619495992
+-2.279714087920084,988.0,111.8388503988096,,High,Moderate,Specialty,Trough,High,,Decline,-0.29377557104916097
+16.766869392453636,6852.0,136.56186459220783,Luxury,Medium,Moderate,Specialty,Expansion,Medium,Intensive,Decline,-3.4062012789746685
+-23.161220111574007,1133.0,140.56060337376718,Budget,Medium,Moderate,Specialty,Contraction,Low,Intensive,,-1.7023661814262558
+13.024871899070163,882.0,81.41327087010526,Premium,Medium,Moderate,Specialty,Peak,High,Selective,Growth,-0.9800326988051182
+-1.939631904998727,4045.0,116.79913565158662,Standard,High,Weak,Niche,Contraction,Low,Intensive,Growth,-2.877578948475878
+15.644423692488104,10627.0,109.30661474378786,Premium,High,Moderate,Specialty,Contraction,High,Selective,Maturity,-0.19747277603078706
+-15.690623340480649,12063.0,,Luxury,Low,Moderate,Mass Market,Peak,High,Selective,Growth,-1.9436475153944412
+-10.581751180994814,193.0,109.45150192258772,Budget,High,Iconic,Mass Market,Peak,Medium,Intensive,Introduction,-0.3874639791955401
+20.482318448989318,19144.0,90.0913058861057,Standard,Low,Strong,Mass Market,Expansion,Medium,Intensive,Introduction,-1.820280462414805
+25.722515277424023,,91.28395095456045,Luxury,High,Moderate,Specialty,Contraction,Medium,Selective,Maturity,-0.31070973255728074
+-6.930386209721625,9178.0,129.14653977378265,Budget,High,Weak,Mass Market,Contraction,Low,Selective,Growth,-2.905975614159941
+26.98359616273713,,123.32695258385922,Premium,,Strong,Niche,Expansion,Low,Intensive,Growth,-3.068315182624538
+22.62889926768841,10078.0,97.92682979985995,Luxury,Low,Strong,Mass Market,Peak,High,Intensive,,-2.263788954074589
+-11.896665099186514,19752.0,82.81144727636979,Premium,High,Weak,Specialty,Trough,Medium,Intensive,Decline,-2.6905314022763385
+-27.660847614874886,1383.0,106.98466032935853,Budget,High,,Specialty,Trough,Low,Selective,Decline,-1.709870569256402
+16.86416960739367,2440.0,118.91298159300209,Standard,High,,Niche,Peak,Low,Selective,Growth,-2.2263238415146756
+24.62658847868292,18470.0,146.1571376941927,,Medium,Iconic,Mass Market,Peak,High,Selective,Introduction,-1.907335138055672
+-28.445830080565482,15562.0,95.34283141916765,Luxury,Low,Strong,Specialty,Contraction,High,Intensive,Growth,-0.7497960151587528
+,12973.0,91.06126510297668,Standard,Medium,Moderate,Specialty,Expansion,Low,Selective,Introduction,-0.3547787171803005
+18.30231604526319,16034.0,88.31766059123366,Premium,Medium,Strong,Niche,Expansion,High,Intensive,Introduction,-1.7086803670621418
+0.4288553551958003,12336.0,93.82968958747148,Premium,Medium,Weak,Mass Market,Trough,,Intensive,Introduction,-3.1053642007531828
+20.703901605623884,18054.0,110.96698375079384,Premium,,Moderate,Niche,Expansion,High,Intensive,Maturity,-1.3162188938429047
+3.9917660563181983,2893.0,,Standard,Medium,Weak,Mass Market,Peak,,,Growth,-0.26410388004273777
+-20.439314392774563,3851.0,85.41378557536466,Standard,Medium,Iconic,Niche,Trough,Medium,Intensive,Decline,-0.17386088312539183
+0.9347362487522872,2859.0,138.9827405538764,Luxury,,Iconic,Mass Market,Contraction,Low,Selective,Introduction,-2.4169166419258308
+-24.03028838711625,17537.0,145.74905314471124,Luxury,Medium,Moderate,Mass Market,Contraction,Medium,Intensive,Maturity,-1.5479171092232216
+-21.070721834032977,5505.0,102.05878064432555,Luxury,High,Strong,Specialty,Expansion,Medium,Intensive,Maturity,-1.2465257857150633
+-4.749306675865373,1050.0,104.32107589576974,Premium,Low,Weak,Mass Market,Trough,Low,Selective,Introduction,-0.4249370953675422
+,18012.0,115.70911909144684,Standard,,Iconic,,Trough,Medium,Intensive,Maturity,-1.147668369262861
+7.041817797616801,16758.0,117.77094658952527,Premium,Medium,Strong,Mass Market,Peak,High,Intensive,Maturity,-1.646979711799354
+-10.796294007849824,9016.0,115.546928360344,Standard,Low,Moderate,Mass Market,Contraction,Low,Intensive,Growth,-3.7188654270148516
+26.329749797627898,8134.0,120.040492938217,Budget,Medium,Iconic,Mass Market,Trough,Medium,Selective,Decline,-2.0052098822254947
+2.346721355506311,5132.0,99.63642225665544,,Medium,Iconic,Niche,Trough,Low,Intensive,Decline,-1.6606742799797316
+18.69869464378266,759.0,121.08360577596136,Luxury,High,Iconic,Specialty,Peak,Medium,Intensive,Introduction,-3.0678155670603013
+-3.611362839589976,6244.0,90.78435068836905,Premium,Medium,Moderate,,Expansion,High,Selective,Maturity,-2.0393701495468046
+22.21133697322147,3266.0,110.37578762278173,Standard,High,Moderate,Specialty,Trough,Low,Intensive,,-1.1238213204519694
+-5.592025101340951,581.0,100.35221738910846,Luxury,Low,Moderate,Niche,Expansion,,Intensive,Maturity,-2.9926632047386983
+-2.4830695055239573,19783.0,86.74359271409882,Premium,High,Strong,Niche,Contraction,Medium,Selective,Maturity,-3.7625702657692246
+27.496874672369074,,127.5841136548895,Luxury,Low,Moderate,Specialty,Expansion,High,,Introduction,-0.44573322637137336
+-18.910795821346184,11743.0,113.24713098219559,Luxury,Low,Strong,Specialty,Expansion,Low,Intensive,Growth,-2.6110764863015477
+-23.29209172477026,5721.0,98.6165417494785,Premium,Low,Iconic,Niche,,Medium,Intensive,Maturity,-2.3227167364374743
+-18.069797787317164,13479.0,,Budget,,Strong,Specialty,Trough,High,Selective,Growth,-0.2854588268991316
+11.99291399643586,11635.0,113.11833511511996,Premium,Low,Iconic,Specialty,Peak,Medium,Intensive,,-3.0412299423198847
+-18.047015292943207,13285.0,104.20261863513633,Luxury,High,Weak,Mass Market,Contraction,High,Selective,Growth,-1.504849295906189
+-18.17501819350717,14663.0,125.64387212502398,Standard,High,Moderate,Specialty,Contraction,Low,Intensive,Growth,-0.7835264131372734
+-27.76396574031148,15254.0,118.24080846326083,Standard,Medium,Weak,Niche,Expansion,Low,Selective,Maturity,-3.057349343558813
+2.156900007376116,1870.0,109.00191137736294,Premium,Low,Weak,Specialty,Contraction,High,Selective,Introduction,-1.9965756344920709
+-20.69447544230721,4958.0,,Premium,Medium,Weak,Specialty,Peak,Low,Intensive,Decline,-2.4841393640656912
+-12.910055920099946,19964.0,115.71197098117926,Standard,High,Strong,Specialty,Peak,Low,Intensive,Growth,-3.421973136819637
+15.523187616843316,14843.0,131.64564025475633,Premium,High,Moderate,Mass Market,Trough,Medium,Intensive,,-2.052386327991738
+13.471071560406571,,86.66058743137748,Standard,High,Weak,Mass Market,Expansion,Low,Intensive,Growth,-0.450050844411932
+-21.252690955270463,19696.0,94.94859468865015,Budget,Low,Iconic,Niche,Trough,High,Intensive,Introduction,-3.723945863061573
+14.82276969871365,16290.0,120.14280194221959,Budget,Medium,Strong,Niche,Expansion,High,Intensive,Decline,-2.2393331590280363
+-25.574357288813324,19311.0,80.93588627318583,Budget,Medium,Weak,Mass Market,Trough,Low,Selective,Decline,-1.9713355855387693
+-18.789648946150614,311.0,139.38569676716517,Luxury,Low,Weak,Specialty,Contraction,High,Selective,Decline,-2.501487012229189
+-29.09271218368981,17357.0,104.19402852655465,Premium,High,Moderate,Niche,Trough,Low,Selective,Maturity,-3.4237240817248558
+-6.738500347869476,18772.0,92.24285584827618,Budget,Low,Strong,Niche,Peak,Low,Selective,Growth,-1.3638990586475939
+1.5645896669227994,12860.0,98.02466093213165,Budget,Low,Weak,Niche,Trough,High,Intensive,Maturity,-1.6230947118971075
+23.36338933649182,14201.0,119.71752149718537,Luxury,Low,Weak,Specialty,Peak,High,Intensive,Maturity,-2.879958635168683
+-27.487183048623155,9799.0,96.0781516336444,Luxury,High,Strong,Specialty,Peak,Low,Intensive,Introduction,-3.684552021383522
+7.84434890383222,,131.49959903953146,Luxury,Medium,Weak,Niche,Trough,Medium,Selective,Maturity,-2.2899991800467827
+-22.411128435465432,4752.0,87.03240549150877,Premium,High,Strong,Mass Market,Contraction,Low,Selective,Decline,-2.026802285236019
+-27.110031689714432,,108.20592980169558,Budget,Medium,Moderate,Mass Market,Peak,Low,Selective,Maturity,-3.958258481739713
+-7.645760471503639,17685.0,82.39777039041104,Standard,Medium,Weak,,,High,Selective,Decline,-3.461092167642642
+-0.04802891309599744,9752.0,117.9575953125976,Budget,High,Weak,Mass Market,Contraction,Medium,Selective,Growth,-3.2139662185361244
+6.116676564738896,163.0,82.78077736356244,Budget,Low,Strong,Niche,Expansion,Medium,,Decline,-1.968440510624896
+13.62376414622274,7872.0,112.35870579200076,Standard,Medium,Iconic,Niche,Expansion,Medium,Intensive,Decline,-1.994196989568684
+,4052.0,147.78885522375893,Standard,High,Strong,Niche,,Low,Selective,Introduction,-2.653525562722324
+-24.543860152284733,18085.0,99.32336418683079,Budget,Low,Weak,Niche,,High,Selective,Introduction,-3.9278300459605244
+24.5873485385493,571.0,133.8265477807191,Standard,High,Moderate,Niche,Trough,High,Intensive,Decline,-3.3439923946980636
+-10.146384092255136,14492.0,,Premium,Low,Iconic,Mass Market,Expansion,Medium,Selective,Decline,-2.396187702182212
+-14.150865382908947,18619.0,96.4708982658391,Luxury,Low,Moderate,Mass Market,Expansion,High,Intensive,Decline,-3.8482965317622377
+15.010446837215753,14827.0,143.81736770080596,Premium,High,Iconic,Specialty,Peak,High,Intensive,Growth,-1.1702504381128493
+-14.280076487978503,4962.0,138.39149004514056,Luxury,Medium,Strong,Specialty,Peak,Medium,Intensive,Introduction,-3.022835080800056
+-23.67053254013368,10676.0,110.27066744477875,Standard,Low,Strong,Specialty,Peak,High,Selective,Introduction,-3.955546193609002
+-29.86912446152558,2556.0,120.07983146244146,Premium,High,Moderate,,Expansion,Low,Intensive,Maturity,-0.45758241875694994
+-17.027171531557443,4758.0,104.92430668032877,Budget,Low,Iconic,Specialty,Expansion,Low,Selective,Maturity,-2.3058375015313755
+26.135337643081037,2498.0,146.82078978333195,Luxury,High,Moderate,Niche,Peak,Low,Intensive,Maturity,-3.512711502659882
+16.44098907175171,16034.0,111.62083834066624,Standard,Medium,Moderate,Niche,Trough,High,Intensive,Maturity,-3.088300048874904
+13.079471240469601,19240.0,105.59988399081725,Luxury,,Strong,Niche,Peak,Medium,Intensive,Decline,-3.6509447937157664
+-25.466486939229576,6557.0,135.85298091906637,Luxury,High,Strong,Specialty,Expansion,Medium,Selective,Maturity,-1.813738810899566
+23.958032612145374,12239.0,107.08997795972763,Luxury,,Moderate,Mass Market,Trough,Low,Intensive,Decline,-2.070337334197398
+3.099963438171663,13394.0,105.89734007454989,Premium,High,Weak,Specialty,Contraction,High,Intensive,Decline,-0.16858158748119978
+-8.969391985473393,13820.0,88.40451329078539,Standard,Medium,Iconic,Specialty,Expansion,High,Intensive,Introduction,-2.0898491384195905
+-5.741398181197987,,107.27812253081294,Premium,Low,Weak,,Contraction,Medium,Selective,Decline,-3.8682609192358997
+9.509570296673033,12215.0,124.55944893590522,Budget,Low,Weak,Specialty,Expansion,Medium,Selective,Introduction,-1.0571425916465258
+-7.443579943954248,6937.0,115.37594300271775,Standard,High,Weak,Specialty,Contraction,High,Intensive,Growth,-3.4050212080451994
+22.901666846069375,6636.0,104.38367488170384,Premium,Medium,,Mass Market,Trough,,Intensive,Growth,-1.8234386219488647
+-0.2952700848086991,18359.0,141.45431848947908,Luxury,Medium,Strong,Specialty,Trough,Low,Selective,Decline,-3.104206361895432
+15.419534500028554,5613.0,94.06261132823394,Budget,Low,Strong,Specialty,Trough,Medium,Intensive,Decline,-0.27772515485867144
+-10.995257252645395,,140.84791151426245,Premium,Low,Strong,Specialty,Expansion,,Selective,Growth,-1.6575545031243726
+-17.35417403912981,4197.0,110.19749230485378,Luxury,Low,Weak,Niche,Contraction,Medium,,Introduction,-3.461211917901161
+21.456659993355807,882.0,109.19217846714979,Premium,Medium,Strong,Specialty,Trough,High,Selective,Decline,-0.7076699395258208
+25.236320703703548,17845.0,134.85765754603074,Premium,Low,Strong,Specialty,Expansion,Low,Selective,,-0.7425516090101896
+19.147144602352185,10565.0,93.88966603037483,Budget,High,Strong,Niche,Peak,Low,Selective,,-3.7079930654402293
+-28.199461493522357,426.0,119.3204733597926,Luxury,Low,Iconic,Specialty,Trough,Low,Intensive,Maturity,-0.696019267154866
+-8.935251193420871,5576.0,136.1719207853934,Premium,High,Moderate,Niche,,Medium,Selective,Decline,-0.5640778848239054
+-16.60351834600327,15954.0,114.27649922976022,,High,Iconic,Specialty,Expansion,High,,Decline,-1.0433484431236377
+0.6753807399893432,19268.0,131.83245831965888,,Low,Strong,Specialty,Contraction,Low,Selective,Decline,-3.7993247464003037
+-28.539447431869988,4684.0,123.460210104324,Luxury,Medium,Weak,Specialty,Expansion,High,Intensive,Maturity,-0.4900960562071126
+3.298383449651979,10366.0,105.95248994304403,Budget,Medium,Weak,Specialty,Peak,High,,Decline,-1.7071079677637955
+-6.577843233768693,1323.0,100.7945449325784,Budget,,Strong,Specialty,Contraction,Low,Selective,Maturity,-0.766564051779508
+-5.530748197855608,12527.0,92.44329561768969,Luxury,Medium,Iconic,Niche,Expansion,Medium,Intensive,Introduction,-1.4893880083417264
+14.870270644946139,8494.0,105.45838756677269,Standard,High,Moderate,Niche,Trough,High,Selective,Decline,-1.3823554590133997
+-3.715279856353227,19340.0,112.17349165366737,Standard,Low,Strong,Niche,Contraction,Medium,Selective,Growth,-1.221579934088994
+,16271.0,82.51379105597417,Premium,High,,Specialty,Peak,High,Intensive,Decline,-1.970882414534762
+21.108813437618366,10518.0,116.44073774073559,Luxury,Low,Iconic,Niche,Contraction,Medium,Intensive,Growth,
+-16.87339434787826,7305.0,141.12079634993054,Budget,High,Moderate,Specialty,Expansion,Low,Intensive,,-1.546989872398091
+-16.302103792755194,6536.0,102.2443425517952,Standard,High,Iconic,Specialty,Peak,Medium,Intensive,Growth,-3.815454770009608
+20.277994584581776,13833.0,121.72434097444433,Premium,Medium,Weak,,Expansion,Medium,Selective,Maturity,-0.2844116882067942
+-25.813062486529173,6174.0,94.58492678648416,Luxury,Low,Moderate,Specialty,Trough,High,Selective,Introduction,
+8.943721195203821,12899.0,123.50664939567609,Luxury,High,Strong,Niche,Contraction,High,Intensive,Introduction,-2.8149681067147965
+-4.7406993354397,18098.0,113.65835827391075,,Medium,Weak,Mass Market,Expansion,Medium,Intensive,Introduction,
+27.60693027953282,18529.0,93.45269940585187,Premium,High,Strong,Specialty,Expansion,Medium,Selective,,
+-5.438757731619578,921.0,143.82122272942277,Premium,High,Weak,Specialty,Expansion,Low,,,-1.0914300196744962
+-19.112654245894042,4075.0,132.59963411234028,Standard,High,Strong,Niche,Trough,Medium,Intensive,Introduction,-0.9164417273428453
+-18.345727553514013,18587.0,139.61010528084608,Luxury,High,Moderate,Mass Market,,Low,Selective,Introduction,-2.0524811038239408
+15.915624848143409,4324.0,109.0975369733344,Budget,Low,Strong,Mass Market,Trough,Low,Selective,Introduction,-1.3942481966784723
+6.3874102809318245,13877.0,81.96650418536586,Budget,Medium,Iconic,Specialty,Expansion,Medium,Selective,Maturity,-0.9264350330601143
+25.21773150767376,14859.0,88.5983036058341,Premium,High,Moderate,Mass Market,Expansion,Low,Intensive,Growth,-0.5015272667932762
+,8510.0,85.39276833272643,Premium,High,,Niche,Peak,High,Selective,Decline,-0.9565352794326825
+24.35504244035627,15099.0,95.878902552152,Luxury,Low,Iconic,Niche,Peak,High,Selective,Maturity,-1.0396367412040197
+-20.003847188442393,10085.0,147.06440805017064,Standard,Medium,Weak,Mass Market,,High,Selective,Maturity,-3.1766242789382217
+21.726119522534162,925.0,92.10298776798469,Standard,Medium,Moderate,Specialty,Contraction,Medium,Selective,Decline,-1.9473996943026042
+-2.7171149150740384,16789.0,85.3853346698238,Luxury,Low,Moderate,Niche,Contraction,Medium,Intensive,Growth,-3.288712477341586
+14.287896530886755,16298.0,102.00363178924664,Luxury,Low,Weak,Mass Market,Contraction,Low,Selective,Maturity,-0.9692468482616925
+25.212136588000256,7179.0,,Premium,Medium,Iconic,,,High,Selective,Decline,-1.8242410737209478
+-26.651138050186045,10078.0,84.76940997537126,Standard,Medium,Moderate,Mass Market,Contraction,Medium,Intensive,Decline,-3.091366394353837
+10.218494417785521,13194.0,126.32969213946413,Budget,High,Strong,Specialty,,Low,Selective,Maturity,-3.4726205307664566
+7.2053442424976595,5869.0,125.81199322562534,Luxury,High,Moderate,Niche,Contraction,Medium,Intensive,Maturity,-3.438268018716598
+-22.668929548499726,11631.0,106.04364827478344,Premium,Low,Moderate,Niche,Trough,High,,Introduction,-0.6657822634069213
+-22.63893727964863,6754.0,88.12855385129386,Budget,Low,Moderate,Mass Market,Contraction,Low,Intensive,Maturity,
+-23.54204527908479,12230.0,110.4524029532468,Budget,High,Strong,Mass Market,Trough,High,Selective,Maturity,-0.9584001176345267
+-15.188240275481238,2918.0,100.51859143570992,Standard,Low,Strong,Mass Market,Expansion,Medium,Intensive,Introduction,-1.3012025523945279
+25.73649768922126,15562.0,89.97458910381769,Luxury,Low,Strong,Specialty,Trough,High,Intensive,Decline,-3.278839048736047
+6.093351409825594,6060.0,135.394098699081,Standard,Low,Weak,Niche,Expansion,High,Intensive,Growth,-3.4466450172153706
+,14808.0,117.80739820977914,Standard,High,Strong,Mass Market,Contraction,High,Intensive,Maturity,
+-17.64582797854423,16470.0,108.0240298496015,Luxury,Medium,Iconic,Specialty,Trough,High,Selective,Decline,-1.081506361163945
+16.740668691623256,16438.0,102.05934454301729,Standard,High,Moderate,Specialty,Trough,Medium,Intensive,Growth,-0.5855519070745232
+-27.201342193496252,16500.0,88.74271663837239,,Low,Iconic,Niche,Trough,High,Intensive,Maturity,-2.950703739009711
+24.49215422495309,9893.0,,Premium,High,Strong,Niche,Expansion,High,Intensive,Decline,-1.2301197234845405
+8.509760010083895,,129.5507146976563,Standard,High,Iconic,Mass Market,Peak,Low,Intensive,Introduction,-1.5702605568152515
+-15.54814936351004,1154.0,147.9195824245416,Standard,,Strong,Specialty,Peak,Medium,Selective,,-3.2366255311524794
+-21.744431027397745,145.0,139.91540089345224,Budget,High,Strong,Mass Market,Peak,Medium,Selective,Introduction,-1.4585109976312371
+-16.65499244695792,16936.0,127.57085365191044,Premium,Low,Iconic,Niche,Contraction,High,Intensive,Decline,-2.9428923688243325
+,7332.0,136.2127837987631,Standard,High,Weak,Mass Market,Peak,Medium,Intensive,Introduction,-2.2293102050496274
+22.767788379191586,18439.0,116.097448390147,Budget,High,Weak,Specialty,Peak,Medium,,Decline,-0.7493930153229038
+14.822994019291677,17800.0,143.3304055890504,Standard,Medium,Strong,Mass Market,Expansion,Medium,Selective,Maturity,-2.067864019186846
+10.652296891346843,3475.0,84.73280203304691,Luxury,Medium,Moderate,Specialty,,High,Intensive,,-3.9215428062528184
+26.511886078730825,18855.0,92.93138741022779,Luxury,Low,Weak,Mass Market,Trough,High,Selective,Decline,-0.3678248065652445
+-1.0239685300407615,1066.0,92.41493263989203,Budget,Low,Weak,Specialty,Expansion,Medium,Selective,Maturity,-0.8667149783967409
+2.0897467359085127,17108.0,117.70252012894248,Luxury,High,Iconic,Mass Market,Peak,Low,Selective,Maturity,-2.045146243564275
+6.030539810578752,5591.0,118.37511885024958,Luxury,,Weak,Niche,Peak,Low,Intensive,Maturity,-0.675438212448181
+-14.661712267078554,10005.0,111.1571977490943,Standard,Low,Weak,Specialty,Peak,Low,Intensive,Introduction,-0.5990669721284614
+-28.278083165556644,11688.0,120.89922352976467,Budget,Medium,Moderate,Specialty,Expansion,High,Intensive,Growth,-2.7493919001085834
+19.906751972128824,17190.0,140.50341038441337,Luxury,Medium,Iconic,Specialty,Peak,Medium,Selective,Maturity,-2.069139607389086
+10.59537906856589,1812.0,92.87510958991729,Standard,Low,Strong,Niche,Trough,Low,Selective,Decline,-1.6415412872683275
+-16.124631905039916,5935.0,81.11456410607407,Luxury,Medium,Iconic,Specialty,Expansion,Medium,Intensive,Introduction,-2.0604004077214064
+-13.103147703354182,7377.0,138.20306293396771,Luxury,High,Weak,Mass Market,Trough,Medium,Intensive,Decline,-1.610566552655449
+26.25685963683069,3614.0,96.04010106826274,Budget,Medium,Strong,Niche,Contraction,Low,Selective,Maturity,-3.2418438048428624
+23.328851920327843,4548.0,122.91183097537974,Luxury,,Iconic,,Expansion,High,Selective,,-2.8261708443997113
+7.325409321913526,6158.0,115.08775565647382,Premium,Low,Iconic,Mass Market,Contraction,Medium,,Decline,-0.42117541653406443
+-28.74351451036593,16751.0,93.25703571791203,Luxury,Medium,Strong,Specialty,Peak,High,Intensive,Introduction,-2.9710472602570475
+11.26750247538584,16647.0,144.9603855033588,Standard,High,Moderate,,Expansion,High,Selective,,-3.090340285080707
+-13.062043086331162,,149.2382508050091,,Medium,Iconic,Specialty,Peak,Medium,Intensive,Maturity,-3.563398264428702
+-17.331266075281178,,128.98669778500047,Premium,Low,Iconic,Mass Market,Peak,Low,Selective,Growth,-1.7681722392230994
+-23.287371901932342,11019.0,89.90827557327833,Premium,High,Weak,Mass Market,Trough,High,Selective,Introduction,-0.9012986575234541
+24.1978736238675,6155.0,132.7262088572815,Luxury,Low,Weak,Mass Market,Trough,High,Intensive,Maturity,-0.8216520601494333
+13.852333560935861,12934.0,119.5159589719057,Standard,Medium,Strong,Mass Market,Expansion,High,Intensive,Decline,-1.7075905181855484
+-2.6022162181446298,5378.0,85.66065444042255,,Medium,Weak,Specialty,Contraction,Low,Intensive,Decline,-1.1190903587346912
+16.74419557651173,18595.0,147.0883495684384,Budget,Medium,Moderate,Specialty,Peak,,Intensive,Maturity,-0.4123379632599242
+27.35547053659929,3922.0,148.91672288786293,Premium,Low,Moderate,Niche,Trough,High,Selective,Growth,-2.7132261272294844
+-24.361362112375105,17888.0,,Luxury,Medium,Strong,Specialty,Trough,Low,Selective,Growth,-1.9492510775393144
+29.577197560962233,5427.0,142.71718153487984,Premium,Medium,Strong,Specialty,Expansion,Medium,Selective,Growth,-3.5898613905493275
+2.263452344240399,,149.22648430651674,Luxury,Medium,Weak,Mass Market,Contraction,High,Selective,Decline,-0.6823762841163394
+-26.822996318015655,5659.0,94.71080374190896,Luxury,Medium,Moderate,Niche,Contraction,Low,Intensive,Decline,-3.625762930181843
+,5475.0,113.51269702024092,Luxury,Medium,Weak,Niche,Expansion,Medium,Intensive,Growth,-2.116342857613389
+,5630.0,105.33765322860216,Premium,,Iconic,Niche,,High,Intensive,Decline,-2.5738156236749825
+,10919.0,105.80646284130762,Premium,High,Strong,Specialty,Contraction,High,,Maturity,-3.480568921878775
+5.416308225933712,8754.0,89.64765080064952,Premium,Low,Iconic,Mass Market,Expansion,Medium,Intensive,,-0.3716959015307886
+11.114482908505195,11651.0,82.80185008258702,Standard,High,Strong,Mass Market,Contraction,Low,Intensive,Introduction,-1.4862526432344496
+-4.157546651436938,14968.0,111.19093392823305,Standard,Medium,Strong,Mass Market,Expansion,High,Intensive,Growth,-3.9314469876105105
+28.668096051258715,9145.0,133.11609197608374,Luxury,Medium,Iconic,Niche,Peak,Medium,Intensive,Growth,-3.9014651143239054
+-5.031602348918934,3334.0,85.98781712764216,Budget,Medium,Strong,Specialty,Expansion,Medium,Selective,Decline,
+-27.796103848833877,16349.0,,Luxury,Low,Strong,Niche,Contraction,High,Selective,Maturity,-3.821679303273595
+2.3783357383045356,7699.0,102.6150736996035,Budget,High,Moderate,Niche,Contraction,Medium,Intensive,Growth,-2.508896041398804
+21.60849198049374,5571.0,131.20772092764327,Standard,High,Moderate,Mass Market,Expansion,Low,Intensive,Decline,-1.1551326423642925
+8.514352561584602,14011.0,128.54656579123585,Standard,High,Weak,Mass Market,Peak,High,Intensive,Decline,-2.396114902165335
+-20.893918939735983,12136.0,94.28198431726891,Luxury,Low,Strong,Specialty,Peak,Medium,Intensive,Maturity,-1.9058088763183965
+-9.400910606336844,16102.0,93.02129435365006,Standard,High,Weak,Mass Market,Expansion,High,Selective,Decline,-1.2765874209258765
+-12.845021879813064,18608.0,132.10860748705903,Standard,Low,Moderate,Specialty,Expansion,Low,Intensive,Introduction,-2.963460478385716
+-28.021546781677927,1805.0,80.07525497494345,Budget,Low,Weak,Mass Market,Trough,Low,Intensive,Decline,-1.8534690575474357
+4.201023929854465,8644.0,130.1969601161157,Budget,Medium,Weak,Niche,Expansion,Low,Intensive,Decline,-1.9815582264387737
+-1.0627192711043847,16884.0,136.4683280431892,Luxury,High,Weak,Specialty,Trough,Low,Selective,Growth,-3.8272653342883842
+-0.9211082037140663,16162.0,93.54892341298317,Budget,Low,Iconic,Specialty,Peak,Low,Selective,Maturity,-2.9097937054181875
+-19.510938195112956,19213.0,,Premium,High,Moderate,Mass Market,Trough,High,Selective,Maturity,-3.2117894122763557
+-4.637603537741207,7845.0,140.51692614344884,Standard,Medium,Iconic,Specialty,Contraction,Low,Selective,Growth,-2.847436313545594
+-19.90072276434201,14206.0,108.99817643297663,Budget,High,Strong,Niche,Peak,High,Intensive,,-2.4700478995514406
+-15.148924529511332,12042.0,85.43702603215895,Luxury,Medium,Moderate,Niche,Peak,Low,Selective,Growth,-1.4242802130481809
+-9.664784206737682,19345.0,,Premium,Medium,Iconic,Specialty,Contraction,Low,Selective,Introduction,-1.6564934558437243
+-3.829296452427325,11581.0,97.96904988203875,Premium,High,Weak,Specialty,Trough,,Selective,Decline,-3.54165154688927
+-29.472664134652952,13130.0,148.28951104628248,Standard,High,Iconic,Specialty,Contraction,Medium,Selective,Maturity,-0.41414433933694994
+25.58453765362951,16283.0,109.38547049193882,Luxury,High,Weak,Niche,Peak,Medium,Intensive,Maturity,-1.9672301201719296
+14.969518820080609,7174.0,,Premium,Medium,Weak,Niche,Expansion,Low,Intensive,Maturity,-1.28659388315823
+-24.42465912966498,8623.0,130.32547891125188,,High,Moderate,Niche,Trough,Medium,Selective,Maturity,-0.21156636325792144
